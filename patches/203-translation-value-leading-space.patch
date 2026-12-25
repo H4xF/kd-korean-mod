@@ -1,0 +1,43 @@
+diff --git a/Screens/MiniGame/KinkyDungeon/README.md b/Screens/MiniGame/KinkyDungeon/README.md
+index 71841694d61d6a08070a372757e1efcd022dbe88..ff0ff477c63cd08b7ec9b9d22e5f49f8825ccc41 100644
+--- a/Screens/MiniGame/KinkyDungeon/README.md
++++ b/Screens/MiniGame/KinkyDungeon/README.md
+@@ -11,6 +11,7 @@ For more information, please refer to [CONTRIBUTING.md](/.github/CONTRIBUTING.md
+ - Lines starting with `::` indicate exact tag matching
+ - Lines in the format of `# - text` or `# :: key` are provided for convenient translation. You can simply remove the leading `# ` and write your translation on the next line.
+ - The **immediately following line** contains the translation (even if empty, though empty translations won't be used)
++- The translation line is used exactly as written, including leading spaces. Some source texts start with a space because the game appends them to other text (` penalty`, ` (blocked!)`, ` plus XXX`); keep that space in the translation if your language needs it there. A line containing only spaces counts as empty.
+ 
+ Non-matching lines are ignored.
+ 
+diff --git a/Scripts/Text.ts b/Scripts/Text.ts
+index 00b56fa8bb081f84b8fb81b3b4e93bd96cf92727..fd40cad0cfce0eb6b27d799484d9081c0d9d04e0 100644
+--- a/Scripts/Text.ts
++++ b/Scripts/Text.ts
+@@ -116,14 +116,24 @@ class TranslationTextParser {
+ 			const line = lines[i].trimStart();
+ 
+ 			if (line.startsWith("-")) {
+-				textTranslationMap.set(line.slice(1).trimStart(), lines[++i].trimStart());
++				textTranslationMap.set(line.slice(1).trimStart(), this.parseValue(lines[++i]));
+ 			} else if (line.startsWith("::")) {
+-				tagTranslationMap.set(line.slice(2).trimStart(), lines[++i].trimStart());
++				tagTranslationMap.set(line.slice(2).trimStart(), this.parseValue(lines[++i]));
+ 			}
+ 		}
+ 
+ 		return { textTranslationMap, tagTranslationMap };
+ 	}
++
++	/**
++	 * The translation line is taken as written, leading spaces included: source texts such as
++	 * " penalty" or " (blocked!)" are appended to other text and need them. A line with only
++	 * whitespace (or a missing last line) counts as empty, i.e. not translated.
++	 */
++	static parseValue(line: string | undefined): string {
++		if (line == undefined || !line.trim()) return "";
++		return line;
++	}
+ }
+ 
+ ResourceLoader.registerParser("original-csv", async (r) => {

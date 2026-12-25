@@ -1,0 +1,26 @@
+diff --git a/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv b/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv
+index 1e7fd67c7d8a5fb99627935af291da4d13f3513c..89ae974adf8463c16cc372b13c77a6c943d72a4a 100644
+--- a/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv
++++ b/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv
+@@ -21,6 +21,7 @@ RU,Russian
+ PL,Polish
+ KDMods,Mods
+ KDModsLoaded,Mods Loaded.
++KDModConfigsButton,Mod Configuration
+ 
+ RestartNeededEN,"Restart required!"
+ RestartNeededCN,"需要重启！"
+diff --git a/Scripts/KDMods.ts b/Scripts/KDMods.ts
+index ac0accd100aca4895da80c12375a9f4dc61a4cc0..203ee14f62203a3fcc9ca79216b54063b5426c13 100644
+--- a/Scripts/KDMods.ts
++++ b/Scripts/KDMods.ts
+@@ -986,7 +986,8 @@ function KDLoadModSettings() {
+     catch (err) {
+         console.log("Cannot load mod config from local storage.")
+     }
+-	addTextKey("KDModConfigsButton", "Mod Configuration");
++	// Fallback only: keep the CSV text or a translation a mod has already loaded
++	addTextKeyCareful("KDModConfigsButton", "Mod Configuration");
+ 	KinkyDungeonSendEvent("afterModSettingsLoad", {});
+ }
+ 

@@ -1,0 +1,81 @@
+{
+ "note": "Korean for the UI keys that patches/201 and patches/202 add to Text_KinkyDungeon.csv. Unused by a game without those keys.",
+ "entries": {
+  "KDModConfigsButton": {
+   "en": "Mod Configuration",
+   "ko": "모드 설정"
+  },
+  "KDFloaterUnitSP": {
+   "en": "sp",
+   "ko": "sp"
+  },
+  "KDFloaterUnitMP": {
+   "en": "mp",
+   "ko": "mp"
+  },
+  "KDFloaterUnitWP": {
+   "en": "wp",
+   "ko": "wp"
+  },
+  "KDFloaterUnitBalance": {
+   "en": "balance",
+   "ko": "균형"
+  },
+  "KDFloaterUnitCharge": {
+   "en": "charge",
+   "ko": "충전량"
+  },
+  "KDFloaterUnitGP": {
+   "en": "GP",
+   "ko": "금화"
+  },
+  "KDFloaterSpellPoints": {
+   "en": "+AMNT Spell Points!!!",
+   "ko": "주문 포인트 +AMNT!!!"
+  },
+  "KDFloaterReputation": {
+   "en": "AMNT% FCTN rep",
+   "ko": "FCTN 평판 AMNT%"
+  },
+  "KDPerkOrbAccept": {
+   "en": "Accept",
+   "ko": "수락"
+  },
+  "KDPlayerTitleUnknown": {
+   "en": "Unknown",
+   "ko": "알 수 없음"
+  },
+  "KinkyDungeonSpellCastFromBookNoDelay": {
+   "en": "Cast From Book (no turn delay)",
+   "ko": "주문 목록에서 시전 (턴 지연 없음)"
+  },
+  "KDWToolsToggleScrollMode_LayerBonus": {
+   "en": "Layer Bonus",
+   "ko": "레이어 보너스"
+  },
+  "KDWToolsToggleScrollMode_Rotation": {
+   "en": "Rotation",
+   "ko": "회전"
+  },
+  "KDWToolsToggleScrollMode_Scale": {
+   "en": "Scale",
+   "ko": "배율"
+  },
+  "KDWToolsLayerAbbrMode_Short": {
+   "en": "Short",
+   "ko": "약칭"
+  },
+  "KDWToolsLayerAbbrMode_Full": {
+   "en": "Full",
+   "ko": "전체"
+  },
+  "KDDownloadSave": {
+   "en": "Download Save",
+   "ko": "저장 파일 내려받기"
+  },
+  "KDDownloadFullBackup": {
+   "en": "Download Full Backup",
+   "ko": "전체 백업 내려받기"
+  }
+ }
+}

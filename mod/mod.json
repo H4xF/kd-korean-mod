@@ -1,0 +1,14 @@
+{
+	"modname": "Korean Translation",
+	"moddesc": "Unofficial Korean (KR) translation of the game text. Kinky Dungeon is by Strait Laced Games LLC. Select KR as the language: it replaces the game's KR translation and, on a game without the Korean text engine, resolves Korean particles and wraps Korean on spaces. Other languages are not changed.",
+	"modbuild": "2.1.0",
+	"gamemajor": 5,
+	"gameminor": 5,
+	"gamepatch_min": 0,
+	"gamepatch_max": -1,
+	"priority": 0,
+	"fileorder": [
+		"Text_KinkyDungeon_KR.txt",
+		"init.ks"
+	]
+}

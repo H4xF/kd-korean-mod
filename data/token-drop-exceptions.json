@@ -1,0 +1,3845 @@
+{
+ "note": "exceptions: placeholders the Korean text drops on purpose, mostly possessives and pronouns that Korean omits when the owner is already clear. notTokens: words the checker takes for placeholders but the game never substitutes in that key.",
+ "exceptions": {
+  "KinkyDungeonStatIncantation": {
+   "tokens": [
+    "${YouObj}"
+   ]
+  },
+  "AttackDollsmithDoll": {
+   "tokens": [
+    "${Etheir}",
+    "${yours}"
+   ]
+  },
+  "rDollTransformPart2_Legs": {
+   "tokens": [
+    "${yours}"
+   ]
+  },
+  "rDollShoppeVisitorBeBought_Continue_Continue": {
+   "tokens": [
+    "${Ethem}",
+    "${Ytheirs}"
+   ]
+  },
+  "KDNPCStruggle": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferElementalForce": {
+   "tokens": [
+    "${Etheir}",
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonRemindJailChaseElementalDefend0": {
+   "tokens": [
+    "${Pthey}"
+   ]
+  },
+  "KinkyDungeonRemindJailChaseAthenaDefend0": {
+   "tokens": [
+    "${Pthey}"
+   ]
+  },
+  "KinkyDungeonRemindJailChaseAngelDefend0": {
+   "tokens": [
+    "${Pthey}"
+   ]
+  },
+  "KinkyDungeonRemindJailPlayBanditStruggle": {
+   "tokens": [
+    "${Pthem}"
+   ]
+  },
+  "LootChestSpell": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythey}"
+   ]
+  },
+  "AttackWitchSlimeBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerLatexCutHandsBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rDragonheartQuestHelp": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KinkyDungeonOrgasm3": {
+   "tokens": [
+    "${Ythey}"
+   ]
+  },
+  "rDollTransformCaress": {
+   "tokens": [
+    "${Etheir}",
+    "${Ptheir}"
+   ]
+  },
+  "rDollTransformCaressAlt": {
+   "tokens": [
+    "${Etheir}",
+    "${Ptheir}"
+   ]
+  },
+  "dDollShoppeVisitorAttack_Confirm": {
+   "tokens": [
+    "${You}"
+   ]
+  },
+  "rGenericAllyLetMePass": {
+   "tokens": [
+    "${Ythey}"
+   ]
+  },
+  "rPrisonerJailUnlockOwnBrat": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rGenericAllyHelpMe_Leave": {
+   "tokens": [
+    "${Ytheir}",
+    "${yourself}"
+   ]
+  },
+  "rPrisonerJailUnlockHandsBound": {
+   "tokens": [
+    "${Ythey}"
+   ]
+  },
+  "rPrisonerJailOwnUnlockHandsBound": {
+   "tokens": [
+    "${Ythey}"
+   ]
+  },
+  "rPrisonerLatexUnlockHandsBound": {
+   "tokens": [
+    "${Ythey}"
+   ]
+  },
+  "rAllyPunish": {
+   "tokens": [
+    "${Ythem}"
+   ]
+  },
+  "KillWitchRope": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMageZombieBind": {
+   "tokens": [
+    "${Ethey}"
+   ]
+  },
+  "AttackClericHighLock": {
+   "tokens": [
+    "${Ethey}"
+   ]
+  },
+  "AttackWardenFighter": {
+   "tokens": [
+    "${Ethey}"
+   ]
+  },
+  "KinkyDungeonSummonMultiBramble": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSummonMultiSummonedDrone": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSummonMultiSummonedCaptureDrone": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSummonMultiMikoGhost": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastArmorUpArea": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSummonMultiTickleHand": {
+   "tokens": [
+    "${Ptheir}",
+    "${Pthey}"
+   ]
+  },
+  "rOfferWolfRestraintForceYes": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "rOfferElementalYes_Yes": {
+   "tokens": [
+    "${Etheir}",
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastDollConvert": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastDollConvertMany": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastMagicMissileChannel": {
+   "tokens": [
+    "${Ptheir}"
+   ]
+  },
+  "rPrisonRepeat": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rOfferDusterGagYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferDragonYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rArmorerShop_NoMoney": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperTeleportDebt_Pay": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperOfferHelpDebt_Pay": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferMithrilRopeForce_Yes": {
+   "tokens": [
+    "${Ethey}"
+   ]
+  },
+  "rShopkeeperStartDivineAsk": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDDoorknobSuccessArms": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDDoorknobFeet": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCantUsePotionsKneel": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDBanditMiscast": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDBuffDesc_FuukaOrb": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDBuffDesc_ManaRegenSuspend": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDBuffDesc_GhostDeal": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDBuffDesc_d_OrgasmResist": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDBuffDesc_Ignite": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDBuffDesc_d_SlimeMimic": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDBuffDesc_LockdownTry": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDBuffDesc_NovicePet": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "WaitExhaustion": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "WaitExhaustionAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "WaitExhaustionArousedHeavy": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "LootChestTrapMagicBelt": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "LootCacheLostItems": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemScrollLegsUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemAncientPowerSourceSpentUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemPotionInvisibilityUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemWaterRuneUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemDollIDUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemElfCrystalUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSlippery": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "ItemPickupArcaneCrystal": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastBlasterBlast": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "AttackAngelBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAngelLock": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillAllyDoll": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMaidforce": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillMaidforceMini": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMaidforceMiniStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMaidforceHeadLock": {
+   "tokens": [
+    "${Etheir}",
+    "${Ytheir}"
+   ]
+  },
+  "AttackElementalFire": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackElfRanger": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillElf": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackElfLock": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillTalismanZombie": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackSamuraiZombieStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillDeputy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDragonPoisonStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDragonPoison": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDragonShadowPull": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDragonShadow": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDollsmithBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDollmaker": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDollmakerBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackWolfApprentice": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillAlkahestor": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackElementalLeatherBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackElementalLeather": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillMiner": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMiner": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMinerLock": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillBanditMerchant": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackBanditChief": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackBanditGrapplerBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillMummy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMummy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMeleeCleric": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackClericHigh": {
+   "tokens": [
+    "${Etheir}",
+    "${Ytheir}"
+   ]
+  },
+  "KillFreeDoll": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackFungal": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackPuppetLostBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackPuppetSummonedBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDressmakerBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackPuppetmasterBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackPuppeteerBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillNurse": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillLibrarian": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackLibrarianLock": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillJailer": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillGuard": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackGuardHeavy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackGuardHeavyStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackCorruptedAdventurer": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDemon": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackDemonStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KinkyDungeonStrugglePickFail2": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStrugglePickBreak": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonAttemptPickFail2": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonAttemptPickBreak": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleCutFail2": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleCutBreak": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonUseCrackLegs": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonNeedGrip": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleStrict": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleImpossibleBoundAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleRemoveNeedEdgeAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleNeedEdge": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleNeedEdgeWrong": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleRemoveNeedEdgeWrongEdgeAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleRemoveStrictAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleCutImpossibleBoundAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleCutStrictAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleFailClampsAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleFailEarplugs": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleFailEarplugsAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleImpossibleEarplugsBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleStruggleImpossibleEarplugsBoundAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleRemoveImpossibleEarplugsBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleRemoveImpossibleEarplugsBoundAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleRemoveImpossibleBoundBubble": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStruggleRemoveImpossibleBoundBubbleAroused": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCantUsePotions": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCantUsePotionsStrict": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonDropPick": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonDropKnife": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonDropEnchKnife": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonDropRedKey": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonDropBlueKey": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPurpleLockRemoveFail": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSwipeDoorUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSwipeDoorFail": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonScanDoorUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPoolDrinkFace": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPoolDrink0": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDElbowCuffsBlock0": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDElbowCuffsBlock1": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "ItemPickupHeart": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "ItemPickupLore": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "ItemPickupEscortDrone": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDSpellEmpowerMsg": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellMiscastArms": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastWindBlast": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastShadowSlash": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastIgnite": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSteelRainPlug": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSteelRainBurst": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSleet": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastZoneOfFrost": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastColdFeet": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastVolcanism": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastAnimatePuppet": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSlimeWallVert": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSlimeWallHoriz": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastLatexWallVert": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastLatexWallHoriz": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastEarthformRing": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastEarthformMound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastEarthformLine": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastEarthformArc": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastBoulderKick": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastPetsuit": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSelfPetsuit": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastDisplayStand": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastSelfDisplayStand": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastInvisibility": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastResistCharm": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastShadowBlade": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastAlly": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastGolem": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSummonSingleDecoy": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastDisarm": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCrystalPunish1": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonEndVibeCease": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStartVibe": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonHopping1": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonHoppingCrouch1": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInching1": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInching2": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonShock": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonEstim": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseUnlock5Keys": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDSubmissionCurseApply": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseUnlockKey": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseInfoMistressKeyHave": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonTrapSpawnShadowHand": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonGuardApproach": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonOrgasm6": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonOrgasm8": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonEdge0": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonEdge1": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonEdge3": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonDeny6": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonChastityDenyCorner": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPlaySelfAutomatic": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPlaySelfAutomaticBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPlaySelfBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPlaySelfBoundChastityCorner": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPlaySelfBoundChastity": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSelfBondagePlug": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSelfBondageNipple": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSelfBondageEnchanted": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedBelt": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedBra": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedMuzzle": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedBallGag": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedBPlug": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedPlug": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedVibe": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedMittens": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleMistressKeyEnchantedArmbinder": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonMistressKeysTakenAway": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonNoItemToRemove": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonStealBack": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDWeaponConfiscated": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rHeadMaidExcuseMe": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rBluffed": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPunishmentBrat": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rWeaponFoundBrat": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dWeaponFoundDenyGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dPrisonIntroNewLife_BratGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dPrisonIntroNewLife_SubGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dPrisonIntroRules_BratGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dPrisonIntroRules_SubGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dPrisonRepeat_Struggle": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferDressForce_Failure": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferDress_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDressYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDressForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferKiguYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferKigu_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferKiguYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferKiguForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferSenseDep": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferSenseDep_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferSenseDepYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferSenseDepForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferDusterGagYes_Yes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferDusterGagForce": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferDusterGag_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDusterGagYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDusterGagForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferArmorYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferArmor_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferArmorYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferIce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferIceYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferAutoTape_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferAutoTapeYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferAutoTapeForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferHiTechCables_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferHiTechCablesYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferHiTechCablesForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferScarfYes_Yes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferScarfForce_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferScarf_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferScarfYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferScarfForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferResin_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferResinYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferSlime_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferSlimeYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferSlimeForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferWolfRestraintYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferWolfRestraint_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferWolfRestraintYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferWolfRestraintForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferMithrilForceYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferMithril_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferMithrilYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferMithrilForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferMithrilRope_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferMithrilRopeYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferHighSecYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferHighSecForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferKitty_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferKittyYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferShackles_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferShacklesYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferShacklesForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferComfy_No": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferComfy_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferComfyYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferComfyForce_YesGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferComfyForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferDragonForce": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferDragon_YesGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDragon_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDragonYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDragonForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferMaidRestraintForceYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferMaidRestraintForce_Failure": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferMaidRestraint_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferMaidRestraintYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferMaidRestraintForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferObsidian_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferObsidianYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferObsidianForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferVineYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferVine_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferVineYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferVineForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferChainForce": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferChain_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferChainYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferChainForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferNeoLink_Yes": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferNeoLink_YesGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferNeoLink_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferNeoLinkYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferNeoLinkForce_No": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLatex_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLatexYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLatexForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLatex2_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLatex2Yes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLatex2Force_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferChastityForce_Failure": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dOfferChastity_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferChastityYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferChastityForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferChastityObserve": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferCursedForce_Failure": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dOfferCursed_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferCursedYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferCursedForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferCursedObserve": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferLeatherYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferLeather_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLeatherYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferLeatherForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferRopesYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferRopesForce": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferRopes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferRopesYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferRopesForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferWolfgirl": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferWolfgirlForce": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferWolfgirl_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferWolfgirlForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferMaidYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferMaidYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferMaidForce_Failure": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythey}"
+   ]
+  },
+  "dOfferMaid_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferMaidForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferWitchYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferWitchYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferWitchForce_Failure": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythey}"
+   ]
+  },
+  "dOfferWitch_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferWitchForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferBast": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferBast_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferBastForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferDressmakerNo": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferDressmakerForceYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferDressmakerForce_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferDressmaker_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferDressmakerForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferAlchemistForce_Failure": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferAlchemist_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferAlchemistForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferElfYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferElfNo": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferElfForce": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferElf_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferElfForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferElementalForceYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferElementalForce_Failure": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferElemental_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferElementalForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferBountyhunterForceYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferBountyhunterForce_Failure": {
+   "tokens": [
+    "${Etheir}",
+    "${Ytheir}"
+   ]
+  },
+  "dOfferBountyhunter_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferAncientRobotForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferDragonheartYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferDragonheartYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferDragonheartForce_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferDragonheartForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferBanditYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferBanditYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferBanditForce_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferBanditYes_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferBanditForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferFungal_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferFungalForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferApprenticeForce_Failure": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dOfferApprentice_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferApprenticeForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rOfferTempYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferTempYes_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rOfferTempForce_Failure": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythey}"
+   ]
+  },
+  "dOfferTemp_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dOfferTempForce_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rBlacksmithShopAttack": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rBlacksmithShop_NoMoney": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rArmorerShopAttack": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rBowyerShopAttack": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rBowyerShop_NoMoney": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShadyShop_NoMoney": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rAntiqueShopAttack": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopBuy_Fail": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rElfCrystalSellElfCrystal": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rFoodSellCookie": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rScrollPlusSellWaterRune": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rGunSell": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rGunSellAttack": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rBombSellAttack": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rBombSellBomb": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rThiefSell": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rCookieSellAttack": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dGhostNegotiate_PossessGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGhostNegotiatePossess_CancelGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGhostNegotiatePossessPleasure_CancelGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGenericAllyFlirt_BondageOfferGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGenericAllyFlirt_BondageOffer_Yes": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGenericAllyFlirt_BondageOffer_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rGenericAllyFlirt_ReleaseBrat": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rGenericAllyFlirt_Release_FailChastity": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dGenericAllyFlirt_LeashWalkGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGenericAllyHelpMeKey": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rGenericAllyDontHelpMe_Leave": {
+   "tokens": [
+    "${Ythem}",
+    "${Ythey}"
+   ]
+  },
+  "dGenericAllyRemoveParty": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGenericAllyJoinParty": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rFuukaDefensive_Question": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rFuukaDefensive_Question_Question_Question_Question_Question": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rFuukaBrat_Question": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dFuukaBrat_ProceedGag_Proceed": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dFuuka_DomGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rFuukaDom_Question": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dFuukaDom_BratGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dFuukaSub_BratGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dFuukaSub_Brat_ProceedGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rFuukaPostIntro": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dFuukaPostIntro_SubGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dFuukaLose_Continue1": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rFuukaStage2": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dShopkeeperRescue_RefuseGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dShopkeeperStart_ShopGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dShopkeeperStartShop_SellStorage": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rShopkeeperTeleport": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dShopkeeperTeleport_PayGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dShopkeeperTeleport_TabGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rShopkeeperTeleportTabYesRestrained": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperTeleportTabYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperTeleportTabNo": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperTeleportTabRetryRestrained": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperTeleportDebt": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dShopkeeperTeleportDebt_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dShopkeeperOfferHelpDivine_PayGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rShopkeeperOfferHelpDivinePay": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dShopkeeperOfferHelpCurse_PayGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rShopkeeperOfferHelpCursePay": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dShopkeeperOfferHelp_PayGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rShopkeeperOfferHelpPayFavor": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dShopkeeperOfferHelp_TabGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rShopkeeperOfferHelpTabYesRestrained": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperOfferHelpTabYes": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperOfferHelpTabNo": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperOfferHelpTabNoPoor": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rShopkeeperOfferHelpTabRetryRestrained": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dShopkeeperOfferHelpDebt_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDCantSleep": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerBandit": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerBanditSub": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDressmakerQuest": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rApprenticeQuest": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rJailerHiSecResist": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rCyberHiSecQuestion2": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rBanditQuest": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerJailUnlockSlow": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailUnlockOwnDom": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailUnlockOwn": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailUnlockOwnSub": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailUnlockOwnGagged": {
+   "tokens": [
+    "${Etheir}",
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailUnlockGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerJailPickHandsBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailPickGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerJailWordNoSpeak": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailWordGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerJailOwnUnlockSlow": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailOwnUnlockGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerJailOwnPickHandsBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailOwnPickGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerJailOwnWordNoSpeak": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerJailOwnWordGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dDollDropoff_Use": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollDropoff_NPC": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dFurniture_NPC": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rFurnitureEnemy": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rTableFoodEat": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dLeyline_Use": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KinkyDungeonFoodEaten": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDShoutHelp2": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dDollmaker_AskGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollmakerAsk_Staff": {
+   "tokens": [
+    "${Ytheir}",
+    "${your}"
+   ]
+  },
+  "dDollmakerAssume_Staff": {
+   "tokens": [
+    "${Ytheir}",
+    "${your}"
+   ]
+  },
+  "rDollmakerFight": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollmakerFight_Wait_Dismiss": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollmakerLose": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDControlHarnessChastityActivate2": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDDollmakerMaskDim": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastGreaterInvisibility": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "AttackChef": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KinkyDungeonTrapSpawnLatexCubeMetal": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDEpicenterAbortNoCurse_EpicenterCursed": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDEpicenterCurseEffectStart": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDEpicenterAbortNoCurse_EpicenterCursed2": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleCursedDamage": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDcurseDamageDamage": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleCursedCollar": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDCursedHeal": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDRobeOfChastityArouse0": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "AttackAdventurer_Brat_Fighter": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Brat_FighterStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Sub_FighterBind": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Sub_Fighter": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Sub_FighterStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Sub_FighterDash": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillAdventurer_Dom_Fighter": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Dom_Fighter": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Dom_FighterStun": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillAdventurer_Switch_Fighter": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackAdventurer_Switch_Fighter": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDConvertToHandcuffsKey": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemCuffKeysUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemRedKeyUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemBlueKeyUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDLimitSurge_Fail": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rCommercePortalReturnGo": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDDisguiseRelease": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDRubberKittyEncaseGetPulled": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDGetPulled": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KillLabAssistant": {
+   "tokens": [
+    "${Etheir}",
+    "${Ethem}"
+   ]
+  },
+  "KDCantWield": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastAllyMove": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDOrderRemove": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDRemoveOnEdge": {
+   "tokens": [
+    "${Ytheir}",
+    "${your}"
+   ]
+  },
+  "KDRemoveOnEdgeSucceedPartial": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDRemoveOnEdgeSucceed": {
+   "tokens": [
+    "${Ytheir}",
+    "${your}"
+   ]
+  },
+  "KDRemoveOnEdgeFailPartial": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDRemoveOnOrgasm": {
+   "tokens": [
+    "${Ytheir}",
+    "${your}"
+   ]
+  },
+  "KDRemoveOnOrgasmSucceedPartial": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDRemoveOnOrgasmSucceed": {
+   "tokens": [
+    "${Ytheir}",
+    "${your}"
+   ]
+  },
+  "KDRemoveOnOrgasmFailPartial": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_RopeQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_LatexQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_LeatherQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_MetalQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_WillQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_ElementsQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_ConjureQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuestFail_IllusionQuest": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuickness_NoComp": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDRaiseDefensesSuccess": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDBreakFreeSuccess": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDEnrageSuccess": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDKick": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDNotEnoughDirtPiles": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuest_Mistress": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuest_MistressTry": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDDistractionBurst_Yes": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDDistractionBurst_YesP": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDHarvest_Yes": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastKineticLance": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDUnbag": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KillTimekeeper": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDKneelSlow": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDGetUpWall": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDTrip": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDTeaseAttack_SquishBreastCast": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDTeaseAttack_HeadpatCast": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDTeaseAttack_VibeToy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDTeaseAttack_VibeToySlow": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDTeaseAttackResist_VibeToy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDTeaseAttackResist_InsertToy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDTeaseAttackResist_Disarm": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "AttackTheWarden2": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackTheWarden2Lock": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenAggressive_Question_Brat_Question": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenDefensive_Question_Question2": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenDefensive_Question_Question_Question_Question_Question_Question3": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dTheWardenBrat_ProceedGag_Proceed": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dTheWardenDom_BratGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dTheWardenSub_BratGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dTheWardenSub_Brat_ProceedGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rTheWardenPostIntro": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dTheWardenPostIntro_BratGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rTheWardenPostIntro_Brat": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dTheWardenPostIntro_SubGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rTheWardenLoseAccept": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenLoseDeny": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenLoseMagic": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dTheWardenLose_Continue1": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rTheWardenWinAcceptCollar": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenWinAcceptBelt": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenWinAcceptCBelt": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenWinGag": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dGenericAllyFlirt_LinkRequestArmsGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dGenericAllyFlirt_LinkRequestLegsGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "AttackDragonGirlPoison": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KinkyDungeonCurseUnlockSpellLock1": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDQuakeCollarFail": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDLeashSpellRemove": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonInventoryItemDynamiteUse": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDDesperateStruggle_Yes": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDUniversalSolventSucceedSelf": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KillCuffedGirl": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillCuffedGirl2": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KillCuffedGirl3": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rTheWardenFuuka": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastMakeEssenceMote": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellTooDistractedMakeEssenceMote": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDShockCollarHit": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerLatex": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerLatexUnlockSlow": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerLatexUnlockGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerLatexCutSlow": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rPrisonerLatexCutGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rPrisonerLatexWordGagged": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rStripSearchSub": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dStripSearchDenyGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dStripSearchCyberDenyGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "AttackMaidKnightLight": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "AttackMaidKnightHeavy": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDMoveCloserDoorBound": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dAdaMasterwork_MasterworkGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dAdaMasterwork_MasterworkUnlockGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rAdaMasterworkUnlockSuccess": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDTugWaistRestraints": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dResistanceRobotNeutralGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dResistanceRobotNegativeGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDLatexKittyCurseEffect": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDLatexKittyCurseEffectFull": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastWeaponAttack": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDCantTouchPsychicNeedVision": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDSafwordMsg": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDRemoveHypno_Doll": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dDollTransformMaterial_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformMaterial_BratGag": {
+   "tokens": [
+    "${Ytheir}",
+    "${your}"
+   ]
+  },
+  "dDollTransform_CaressGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformCaress_Caress2Gag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformCaress_Caress2_FightGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformCaress_Caress2_BackDown2": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformWhimper_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransform_CuriousGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformCurious_Yes2_YesGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformCurious_Yes2_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformCurious_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformCurious_No_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformSubby_NoGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformSubby_NextGag": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rDollTransformWhimper": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollTransformCurious_Yes2_No": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollTransformPart2Altdoll": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dDollTransformPart2_Arms": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rDollTransformPart2_Arms": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollTransformPart2_Silent": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollTransformPart3_Bits": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "dDollTransformPart3_A": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rDollShoppeVisitorSub": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBrat": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBuyout_ContinueFail": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "dAcceptMistress": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "dDollShoppeVisitor_BeAngry": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "rDollShoppeVisitorBeCute_FailLate": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeStill_SuccessLate": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeStill_Fail": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeStill_FailLate": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeBrat_Fail": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeAngry_Fail": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeCute_SuccessVoyeur": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeStill_FailLateVoyeur": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeCute_FailDom": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeCute_FailLateDom": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeBrat_FailSub": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeAngry_FailSub": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeBrat_SuccessLateBrat": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeBrat_FailBrat": {
+   "tokens": [
+    "${Etheir}"
+   ]
+  },
+  "KDStartWear_Lock": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSarcoHexEnd2": {
+   "tokens": [
+    "${Ythem}"
+   ]
+  },
+  "KDStatFreeArms": {
+   "tokens": [
+    "${you}"
+   ]
+  },
+  "KinkyDungeonInventoryItemPotionFrigidUse": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythem}"
+   ]
+  },
+  "AttackDollsmithDollSlow": {
+   "tokens": [
+    "${Etheir}",
+    "${Ythem}"
+   ]
+  },
+  "KinkyDungeonSpellCastLockdown": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastChastity": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastCommandOrgasm": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastFailCommandRelease": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCelestialPunish0": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythem}"
+   ]
+  },
+  "KinkyDungeonTrapLustCloud": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonCurseStruggleKey": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDLeashTugSlow": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonOrgasm7": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythey}"
+   ]
+  },
+  "KinkyDungeonEdge10": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonChastityDeny": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonPunishPlayerResist": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythem}"
+   ]
+  },
+  "rPrisonIntro": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rGenericAllyHelpMe_Confirm": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rJailerHiSec": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rCyberHiSec": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rBed": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDMsgRemoteLinkCHTether": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rDollmakerLoseFinish": {
+   "tokens": [
+    "${Etheir}",
+    "${Ytheir}"
+   ]
+  },
+  "KDPunishSprint": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDPunishStruggle": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDPunishAttack": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDHarnessGagStruggleBlindfold": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KDManaRecharge_Mixed": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "KinkyDungeonSpellCastTransportationPortal": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythem}"
+   ]
+  },
+  "KinkyDungeonSpellTargetKineticLance": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KDMouthGround": {
+   "tokens": [
+    "${Ytheir}",
+    "${Ythey}"
+   ]
+  },
+  "KDOrgasmPsychicLinkEnemy": {
+   "tokens": [
+    "${Ethem}"
+   ]
+  },
+  "rPrisonerLatexWordNoSpeak": {
+   "tokens": [
+    "${Ytheir}"
+   ]
+  },
+  "rDollShoppeVisitorBeBrat_SuccessBrat": {
+   "tokens": [
+    "${Ethem}"
+   ]
+  },
+  "KDRandomText_Plugs0": {
+   "tokens": [
+    "${your}"
+   ]
+  },
+  "KinkyDungeonSarcoHexEnd1": {
+   "tokens": [
+    "${Ythem}"
+   ]
+  }
+ },
+ "notTokens": {
+  "KinkyDungeonLore14": {
+   "tokens": [
+    "GODDESS"
+   ]
+  },
+  "KinkyDungeonLore104": {
+   "tokens": [
+    "GODDESS"
+   ]
+  },
+  "KDToggleShiftLatch": {
+   "tokens": [
+    "Key"
+   ]
+  },
+  "KinkyDungeonRarity": {
+   "tokens": [
+    "Rarity"
+   ]
+  },
+  "KinkyDungeonInventoryItemMistressKey": {
+   "tokens": [
+    "Key"
+   ]
+  },
+  "KinkyDungeonInventoryItemRedKey": {
+   "tokens": [
+    "Key"
+   ]
+  },
+  "KinkyDungeonInventoryItemBlueKey": {
+   "tokens": [
+    "Key"
+   ]
+  },
+  "KinkyDungeonInventoryItemMagicKey": {
+   "tokens": [
+    "Key"
+   ]
+  },
+  "NameDollDoor": {
+   "tokens": [
+    "Control"
+   ]
+  },
+  "RestraintControlHarness": {
+   "tokens": [
+    "Control"
+   ]
+  },
+  "KinkyDungeonProgressionMode0": {
+   "tokens": [
+    "Key"
+   ]
+  },
+  "KDItemFilterRarity": {
+   "tokens": [
+    "Rarity"
+   ]
+  },
+  "KDChangePose": {
+   "tokens": [
+    "Pose"
+   ]
+  },
+  "KDSetPose": {
+   "tokens": [
+    "Pose"
+   ]
+  },
+  "KDEscapeMethod_Key": {
+   "tokens": [
+    "Key"
+   ]
+  },
+  "KinkyDungeonInventoryItemKeyCard": {
+   "tokens": [
+    "Key"
+   ]
+  }
+ }
+}

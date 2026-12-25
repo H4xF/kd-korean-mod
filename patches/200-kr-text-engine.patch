@@ -1,0 +1,482 @@
+diff --git a/Game/src/base/KinkyDungeon.ts b/Game/src/base/KinkyDungeon.ts
+index c4674fa07619bd2eae6c26b0e827338a6e89bc5a..74628f251512813ac618fa2a6927471ec4eadb13 100644
+--- a/Game/src/base/KinkyDungeon.ts
++++ b/Game/src/base/KinkyDungeon.ts
+@@ -114,6 +114,8 @@ let KDEasterEgg = Math.random() < 0.01;
+ /** These languages have characters which are rendered bigger than English. */
+ let KDBigLanguages = ["CN", "KR", "JP"];
+ let KDBigLanguages2 = ["Chinese", "Korean", "Japanese"];
++/** Big languages that still separate words with spaces: wrapped on spaces instead of per character */
++let KDSpaceWrapLanguages = ["KR"];
+ /** Language List */
+ let KDLanguages = ["", "CN", "KR", "JP", "RU", "ES"];
+ 
+diff --git a/Game/src/base/game/KinkyDungeonDraw.ts b/Game/src/base/game/KinkyDungeonDraw.ts
+index c53494240293aac655c95945484ceb3f6165e2a5..ba31780f205e2f06822f5a58b74c76d809f6136c 100644
+--- a/Game/src/base/game/KinkyDungeonDraw.ts
++++ b/Game/src/base/game/KinkyDungeonDraw.ts
+@@ -3785,11 +3785,13 @@ function DrawTextVisKD (Container: PIXIContainer, Map: Map<string, any>, id: str
+ 			sprite.destroy(true);
+ 		}
+ 		let wrap = Params.wordwrap || Params.Text.includes('|') || Params.Text.includes('\\n');
++		// Every displayed string ends here: resolve language markers (Korean particles) on the final text
++		let displayText = KDFinalizeDisplayText(Params.Text);
+ 		// Make the prim
+ 		sprite = new PIXI.Text(wrap ?
+ 			//@ts-ignore
+-			Params.Text.replaceAll('|', "\n").replaceAll('\\n', "\n")
+-			: Params.Text,
++			displayText.replaceAll('|', "\n").replaceAll('\\n', "\n")
++			: displayText,
+ 			{
+ 				fontFamily : Params.font || KDSelectedFont || KDFontName,
+ 				fontSize: fontsize,
+diff --git a/Game/src/base/game/KinkyDungeonGame.ts b/Game/src/base/game/KinkyDungeonGame.ts
+index caeeb921c2804fa7af7a3ca3c73f85b54bc85d28..bcdfe78f6197116e8996ff4e182f3c0c42a62db3 100644
+--- a/Game/src/base/game/KinkyDungeonGame.ts
++++ b/Game/src/base/game/KinkyDungeonGame.ts
+@@ -2661,6 +2661,7 @@ function KinkyDungeonGameKeyUp(lastPress: number): boolean {
+ 
+ function KinkyDungeonSendTextMessage(priority: number, text: string, color: string, time?: number, noPush?: boolean, noDupe?: boolean, entity?: entity, filter: string = "Self"): boolean {
+ 	if (entity && KinkyDungeonVisionGet(entity.x, entity.y) < 1) return false;
++	text = KDFinalizeDisplayText(text); // Messages are final when sent; store them resolved
+ 	if (text) {
+ 		if (!noPush)
+ 			if (!noDupe
+@@ -2691,6 +2692,7 @@ function KinkyDungeonSendTextMessage(priority: number, text: string, color: stri
+ 
+ function KinkyDungeonSendActionMessage(priority: number, text: string, color: string, time: number, noPush?: boolean, noDupe?: boolean, entity?: entity, filter: string = "Action", antifilter?: any): boolean {
+ 	if (entity && KinkyDungeonVisionGet(entity.x, entity.y) < 1) return false;
++	text = KDFinalizeDisplayText(text); // Messages are final when sent; store them resolved
+ 	if (text) {
+ 		if (!noPush)
+ 			if (!noDupe
+diff --git a/Game/src/magic/KinkyDungeonMagic.ts b/Game/src/magic/KinkyDungeonMagic.ts
+index cd420803bdcaaf483b09bb83c435c27e6e7f1dc4..f7fbadc75373ce6ad849e0b84974f7914d50584b 100644
+--- a/Game/src/magic/KinkyDungeonMagic.ts
++++ b/Game/src/magic/KinkyDungeonMagic.ts
+@@ -1780,7 +1780,10 @@ function KinkyDungeonWordWrap(str: string, maxWidthTranslate: number, maxWidthEn
+ 	// console.log('KinkyDungeonDetectLanguageForMaxWidth after', maxWidth);
+ 
+ 	// Check language
+-	if (maxWidth == maxWidthTranslate){
++	if (maxWidth == maxWidthTranslate && KDSpaceWrapLanguages.includes(TranslationLanguage)) {
++		// Korean: break at spaces, counting full-width characters as two columns
++		return KDWordWrapSpaced(str, maxWidthTranslate * 2);
++	} else if (maxWidth == maxWidthTranslate){
+ 		//CJK
+ 		while (str.length > maxWidth) {
+ 			let found = false;
+diff --git a/Screens/MiniGame/KinkyDungeon/README.md b/Screens/MiniGame/KinkyDungeon/README.md
+index 71841694d61d6a08070a372757e1efcd022dbe88..b6e61cf86c5347c12a5ac6d6f51e9bb85a0d8944 100644
+--- a/Screens/MiniGame/KinkyDungeon/README.md
++++ b/Screens/MiniGame/KinkyDungeon/README.md
+@@ -85,6 +85,42 @@ For translations, use the translated form of the verbs within the brackets if yo
+ 
+ TODO: Add gender for objects/verbs for languages with gendered nouns, e.g. Spanish
+ 
++### Korean particle markers
++
++Korean particles (을/를, 이/가, 은/는, ...) depend on the last sound of the word before them, so a particle after a value inserted at runtime (`SPEAKER`, `RESTRAINTNAME`, `EnemyName`, `${EName}`, `${Ethey}`...) cannot be written correctly by hand. In `Text_KinkyDungeon_KR.txt`, write both forms in braces, separated by `/`, directly after the value with no space:
++
++```txt
++SPEAKER{이/가} RESTRAINTNAME{을/를} 당신에게 채웁니다.
++${EName}{은/는} 밧줄{으로/로} 당신을 묶습니다.
++```
++
++The game picks the form right before the text is shown (`KDResolveKoreanParticles` in `Scripts/TextKorean.ts`):
++
++| Marker | After a final consonant | After a vowel | After ㄹ |
++|---|---|---|---|
++| `{을/를}` | 을 | 를 | 을 |
++| `{이/가}` | 이 | 가 | 이 |
++| `{은/는}` | 은 | 는 | 은 |
++| `{과/와}` | 과 | 와 | 과 |
++| `{아/야}` | 아 | 야 | 아 |
++| `{으로/로}` (also `{으로서/로서}`, `{으로써/로써}`, ...) | 으로 | 로 | **로** |
++| any `{이X/X}`: `{이나/나}`, `{이랑/랑}`, `{이라/라}`, `{이다/다}`, ... | 이X | X | 이X |
++| `{이에요/예요}`, any `{이었X/였X}` | 이에요 / 이었X | 예요 / 였X | 이에요 / 이었X |
++
++- The order inside the braces does not matter: `{를/을}` = `{을/를}`.
++- Closing brackets and quotes in front of the marker are skipped: `RESTRAINTNAME(+1){을/를}` looks at `1`.
++- Digits are read the Korean way (0 영, 1 일, 2 이, 3 삼, 4 사, 5 오, 6 육, 7 칠, 8 팔, 9 구; round numbers 십, 백, 천, 만); `%` reads as 퍼센트.
++- Latin words are guessed from English pronunciation (`Ada`→가, `Ann`→을, `Bell`→로; short all-caps words letter by letter, `HP`→가). Words ending in b/d/g/p/t/k are ambiguous and get the dual form.
++- When the sound can't be determined (start of text, a space before the marker, kana, symbols), the conventional dual form is shown: `을(를)`, `이(가)`, `(으)로`, `(이)나`.
++- Braces with anything other than a known Hangul particle pair are left alone, so `${Param}` templates and English text are not affected.
++- Only use markers after values inserted at runtime. After fixed Korean text, write the right particle directly.
++
++Markers are resolved in `DrawTextVisKD` (all on-screen text) and in `KinkyDungeonSendTextMessage` / `KinkyDungeonSendActionMessage` (log entries are stored resolved), only when the language is `KR` (`KDLanguageDisplayTextHooks`).
++
++Korean text is also wrapped at spaces instead of between any two characters (`KDSpaceWrapLanguages` in `KinkyDungeonWordWrap`); a word longer than a line is broken between characters. Chinese and Japanese are unchanged.
++
++Test: `node tools/test_kr_text_engine.js` (needs `node_modules`).
++
+ ### Debugging mode for text
+ 
+ In Debug mode, you can see the text “Key”.
+diff --git a/Scripts/TextKorean.ts b/Scripts/TextKorean.ts
+new file mode 100644
+index 0000000000000000000000000000000000000000..db9066cdd00d7a758b523d24024078f242deff21
+--- /dev/null
++++ b/Scripts/TextKorean.ts
+@@ -0,0 +1,225 @@
++/**
++ * Language-specific text handling that has to run on the final, fully substituted string.
++ *
++ * Korean particles (josa) change form depending on the last sound of the word in front of them,
++ * and that word is often only known at runtime (SPEAKER, RESTRAINTNAME, ${EName}, ...).
++ * Translations therefore write both forms as a marker, e.g. "SPEAKER{이/가} RESTRAINTNAME{을/를} 채웁니다.",
++ * and the marker is resolved right before the text is shown.
++ * See Screens/MiniGame/KinkyDungeon/README.md ("Korean particle markers") for the translator-facing description.
++ */
++
++/** Per-language hook applied to every string right before it is displayed. Languages without an entry pay nothing. */
++let KDLanguageDisplayTextHooks: Record<string, (text: string) => string> = {
++	KR: KDResolveKoreanParticles,
++};
++
++/**
++ * Applies the display hook of the current language (if any) to a final string.
++ * Safe to call more than once on the same string.
++ */
++function KDFinalizeDisplayText(text: string): string {
++	let hook = KDLanguageDisplayTextHooks[TranslationLanguage];
++	if (!hook || !text) return text;
++	return hook(text);
++}
++
++/** A particle marker: two Hangul alternatives separated by "/" inside braces, e.g. {을/를} or {으로/로}. */
++let KDJosaMarkerRegex = /\{([가-힣]+)\/([가-힣]+)\}/g;
++
++/** Last-sound classes used by the particle resolver */
++const KDKO_VOWEL = 0; // no final consonant (batchim)
++const KDKO_CONSONANT = 1; // final consonant other than ㄹ
++const KDKO_RIEUL = 2; // final ㄹ
++const KDKO_UNKNOWN = -1;
++
++/** Particle pairs that are not of the "이X/X" or "으X/X" shape. First entry = form used after a consonant. */
++let KDJosaPairs: [string, string][] = [
++	["을", "를"],
++	["이", "가"],
++	["은", "는"],
++	["과", "와"],
++	["아", "야"],
++	["이에요", "예요"],
++];
++
++/** Readings of the digits 0-9: 영 일 이 삼 사 오 육 칠 팔 구 */
++let KDKoreanDigitSound = [KDKO_CONSONANT, KDKO_RIEUL, KDKO_VOWEL, KDKO_CONSONANT, KDKO_VOWEL,
++	KDKO_VOWEL, KDKO_CONSONANT, KDKO_RIEUL, KDKO_RIEUL, KDKO_VOWEL];
++
++/** Korean names of the Latin letters A-Z (에이, 비, 씨, ..., 엘, 엠, 엔, ..., 알, ...) */
++let KDKoreanLetterNameSound: Record<string, number> = {
++	L: KDKO_RIEUL, R: KDKO_RIEUL, M: KDKO_CONSONANT, N: KDKO_CONSONANT,
++};
++
++/** Characters skipped when looking for the word in front of a marker */
++let KDJosaSkipChars = ")]}>\"'”’」』》〉*";
++
++/**
++ * Returns the particle pair as [after-consonant form, after-vowel form], or null if the two
++ * alternatives are not a known particle pair (the marker is then left untouched).
++ */
++function KDGetJosaPair(a: string, b: string): [string, string] | null {
++	for (let pair of KDJosaPairs) {
++		if (a == pair[0] && b == pair[1]) return [a, b];
++		if (a == pair[1] && b == pair[0]) return [b, a];
++	}
++	// 이었/였, 이었다/였다, ...
++	if (a.startsWith("이었") && b == "였" + a.slice(2)) return [a, b];
++	if (b.startsWith("이었") && a == "였" + b.slice(2)) return [b, a];
++	// 이나/나, 이랑/랑, 이라/라, 이다/다, 이야/야, ... and 으로/로, 으로서/로서, ...
++	if ((a == "이" + b || a == "으" + b)) return [a, b];
++	if ((b == "이" + a || b == "으" + a)) return [b, a];
++	return null;
++}
++
++/** Last-sound class of a Hangul syllable */
++function KDHangulSound(code: number): number {
++	let jong = (code - 0xAC00) % 28;
++	if (jong == 0) return KDKO_VOWEL;
++	if (jong == 8) return KDKO_RIEUL;
++	return KDKO_CONSONANT;
++}
++
++/** Last-sound class of a number written in digits, read the Korean way (10 = 십, 100 = 백, 1000 = 천, 10000 = 만) */
++function KDNumberSound(digits: string): number {
++	let last = digits.charCodeAt(digits.length - 1) - 48;
++	if (last != 0) return KDKoreanDigitSound[last];
++	let zeros = digits.length - digits.replace(/0+$/, "").length;
++	if (zeros == digits.length) return KDKO_CONSONANT; // 영
++	if (zeros % 4 != 0) return KDKO_CONSONANT; // 십, 백, 천
++	if (zeros == 12) return KDKO_VOWEL; // 조
++	return KDKO_CONSONANT; // 만, 억
++}
++
++/** Rough English-pronunciation guess for a word written in Latin letters */
++function KDLatinWordSound(word: string): number {
++	if (word.length <= 4 && word == word.toUpperCase()) {
++		// Acronym, read letter by letter: HP = 에이치피, SL = 에스엘
++		return KDKoreanLetterNameSound[word[word.length - 1]] ?? KDKO_VOWEL;
++	}
++	let w = word.toLowerCase();
++	if (/(ng|m|n|ne|me|ck)$/.test(w)) return KDKO_CONSONANT; // 잉, 엠, 인, 릭
++	if (/(l|le)$/.test(w)) return KDKO_RIEUL; // 벨, 애플
++	if (/[aeiouyw]$|[rsxzfvh]$/.test(w)) return KDKO_VOWEL; // 피터, 버스, 박스
++	return KDKO_UNKNOWN; // b, d, g, p, t, k...: 밥 vs 키트, too unreliable
++}
++
++/** Last-sound class of the text right before a particle marker */
++function KDKoreanFinalSound(text: string): number {
++	let end = text.length;
++	while (end > 0 && KDJosaSkipChars.includes(text[end - 1])) end--;
++	if (end == 0) return KDKO_UNKNOWN;
++	let ch = text[end - 1];
++	let code = ch.charCodeAt(0);
++	if (code >= 0xAC00 && code <= 0xD7A3) return KDHangulSound(code);
++	if (ch == "%") return KDKO_VOWEL; // 퍼센트
++	if (ch >= "0" && ch <= "9") {
++		let m = /[0-9][0-9,]*$/.exec(text.slice(0, end));
++		return KDNumberSound(m[0].replace(/,/g, ""));
++	}
++	if (/[A-Za-z]/.test(ch)) {
++		let m = /[A-Za-z]+$/.exec(text.slice(0, end));
++		return KDLatinWordSound(m[0]);
++	}
++	return KDKO_UNKNOWN;
++}
++
++/**
++ * Replaces every particle marker ({을/를}, {이/가}, {은/는}, {과/와}, {으로/로}, {이나/나}, ...)
++ * with the form that fits the character in front of it.
++ * Undeterminable cases get the conventional dual form, e.g. 을(를) or (으)로.
++ * Strings without markers are returned unchanged.
++ */
++function KDResolveKoreanParticles(text: string): string {
++	if (!text || text.indexOf("{") < 0) return text;
++	let out = "";
++	let last = 0;
++	KDJosaMarkerRegex.lastIndex = 0;
++	let m: RegExpExecArray;
++	while ((m = KDJosaMarkerRegex.exec(text)) != null) {
++		let pair = KDGetJosaPair(m[1], m[2]);
++		out += text.slice(last, m.index);
++		last = m.index + m[0].length;
++		if (!pair) {
++			out += m[0];
++			continue;
++		}
++		let [consonantForm, vowelForm] = pair;
++		// Look at what has been output so far, so that consecutive markers see the resolved previous one
++		let sound = KDKoreanFinalSound(out);
++		if (sound == KDKO_VOWEL) out += vowelForm;
++		else if (sound == KDKO_CONSONANT) out += consonantForm;
++		else if (sound == KDKO_RIEUL) out += consonantForm.startsWith("으로") ? vowelForm : consonantForm;
++		else if (consonantForm.endsWith(vowelForm)) {
++			// (으)로, (이)나
++			out += "(" + consonantForm.slice(0, consonantForm.length - vowelForm.length) + ")" + vowelForm;
++		} else out += consonantForm + "(" + vowelForm + ")"; // 을(를), 이(가)
++	}
++	return out + text.slice(last);
++}
++
++/** Display width of one character in half-width columns: CJK and Hangul count as two */
++function KDTextColumns(ch: string): number {
++	return /[ᄀ-ᇿ　-鿿가-힯！-｠￠-￦]/.test(ch) ? 2 : 1;
++}
++
++/** Splits a word into characters, keeping particle markers whole (a marker is about one syllable wide) */
++function KDSplitWrapUnits(word: string): string[] {
++	return word.match(/\{[가-힣]+\/[가-힣]+\}|[\s\S]/gu) || [];
++}
++
++function KDWrapUnitColumns(unit: string): number {
++	return unit.length > 1 && unit[0] == "{" ? 2 : KDTextColumns(unit);
++}
++
++/**
++ * Word wrap for languages that put spaces between words but use full-width characters (Korean).
++ * Breaks at spaces; a word longer than a whole line is broken between characters.
++ * Existing line breaks ("\n" and the literal "\\n" used in the text files) are kept.
++ * @param str
++ * @param maxColumns - line width in half-width columns (a Hangul syllable counts as 2)
++ * @returns the text with "\n" inserted
++ */
++function KDWordWrapSpaced(str: string, maxColumns: number): string {
++	let lines: string[] = [];
++	for (let paragraph of str.replace(/\\n/g, "\n").split("\n")) {
++		let line = "";
++		let lineColumns = 0;
++		let lineStarted = false;
++		for (let word of paragraph.split(" ")) {
++			let units = KDSplitWrapUnits(word);
++			let wordColumns = 0;
++			for (let u of units) wordColumns += KDWrapUnitColumns(u);
++
++			if (lineStarted && lineColumns + 1 + wordColumns > maxColumns) {
++				lines.push(line);
++				line = "";
++				lineColumns = 0;
++				lineStarted = false;
++			}
++			if (lineStarted) {
++				line += " ";
++				lineColumns += 1;
++			}
++			if (wordColumns > maxColumns - lineColumns) {
++				// Word longer than a line: hard break it
++				for (let u of units) {
++					let w = KDWrapUnitColumns(u);
++					if (lineColumns > 0 && lineColumns + w > maxColumns) {
++						lines.push(line);
++						line = "";
++						lineColumns = 0;
++					}
++					line += u;
++					lineColumns += w;
++				}
++			} else {
++				line += word;
++				lineColumns += wordColumns;
++			}
++			lineStarted = true;
++		}
++		lines.push(line);
++	}
++	return lines.join("\n");
++}
+diff --git a/tools/test_kr_text_engine.js b/tools/test_kr_text_engine.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..8888f20aa75d5821315011e18b2237709af4f7b7
+--- /dev/null
++++ b/tools/test_kr_text_engine.js
+@@ -0,0 +1,117 @@
++// Standalone test for the KR text engine patch (josa markers, Korean word wrap).
++// Loads the real Scripts/TextKorean.ts (transpiled with the repo's TypeScript) into a vm.
++// Usage: node tools/test_kr_text_engine.js   (from the repo root, with node_modules installed)
++"use strict";
++const fs = require("fs");
++const path = require("path");
++const vm = require("vm");
++
++const root = path.resolve(__dirname, "..");
++const ts = require(path.join(root, "node_modules", "typescript"));
++
++function load(ctx, rel) {
++	const src = fs.readFileSync(path.join(root, rel), "utf8");
++	const js = ts.transpileModule(src, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.None } }).outputText;
++	vm.runInContext(js, ctx, { filename: rel });
++}
++
++let failures = 0;
++let count = 0;
++function eq(name, actual, expected) {
++	count++;
++	const ok = actual === expected;
++	if (!ok) failures++;
++	console.log((ok ? "ok   " : "FAIL ") + name + " -> " + JSON.stringify(actual) + (ok ? "" : "   expected " + JSON.stringify(expected)));
++}
++
++// ---------- 1. Josa markers and word wrap (Scripts/TextKorean.ts) ----------
++const kctx = vm.createContext({ TranslationLanguage: "KR", console });
++load(kctx, "Scripts/TextKorean.ts");
++const R = (s) => vm.runInContext("KDResolveKoreanParticles", kctx)(s);
++const F = (s) => vm.runInContext("KDFinalizeDisplayText", kctx)(s);
++
++console.log("== josa ==");
++eq("vowel-final 고양이 을/를", R("고양이{을/를}"), "고양이를");
++eq("consonant-final 밧줄 을/를", R("밧줄{을/를}"), "밧줄을");
++eq("consonant-final 수갑 이/가", R("수갑{이/가}"), "수갑이");
++eq("vowel-final 메이드 이/가", R("메이드{이/가}"), "메이드가");
++eq("ㄹ-final 밧줄 으로/로", R("밧줄{으로/로}"), "밧줄로");
++eq("consonant-final 수갑 으로/로", R("수갑{으로/로}"), "수갑으로");
++eq("vowel-final 체인 은/는 (인 = ㄴ)", R("체인{은/는}"), "체인은");
++eq("ㄹ-final 엘프 ... 벨트 과/와", R("벨트{과/와}"), "벨트와");
++eq("reversed order {를/을}", R("고양이{를/을}"), "고양이를");
++eq("이나/나 after consonant", R("검{이나/나}"), "검이나");
++eq("이랑/랑 after vowel", R("마녀{이랑/랑}"), "마녀랑");
++eq("이라/라 after ㄹ", R("하늘{이라/라}"), "하늘이라");
++eq("아/야 vocative", R("수진{아/야}"), "수진아");
++eq("이다/다 copula after vowel", R("포로{이다/다}"), "포로다");
++eq("이에요/예요 after consonant", R("수갑{이에요/예요}"), "수갑이에요");
++eq("이었다/였다 after vowel", R("포로{이었다/였다}"), "포로였다");
++eq("으로서/로서 after ㄹ", R("노예{으로서/로서} 일"), "노예로서 일");
++console.log("== digits ==");
++eq("digit 1 (일, ㄹ) 을/를", R("1{을/를}"), "1을");
++eq("digit 2 (이) 을/를", R("2{을/를}"), "2를");
++eq("digit 3 (삼) 이/가", R("3{이/가}"), "3이");
++eq("digit 7 (칠) 으로/로", R("7{으로/로}"), "7로");
++eq("digit 6 (육) 으로/로", R("6{으로/로}"), "6으로");
++eq("10 (십) 이/가", R("10{이/가}"), "10이");
++eq("1000 (천) 을/를", R("1000{을/를}"), "1000을");
++eq("20000 (만) 은/는", R("20000{은/는}"), "20000은");
++eq("1,500 (오) 을/를", R("1,500{을/를}"), "1,500을");
++eq("2.5 (오) 이/가", R("2.5{이/가}"), "2.5가");
++eq("0 (영) 이/가", R("0{이/가}"), "0이");
++eq("50% (퍼센트) 이/가", R("50%{이/가}"), "50%가");
++console.log("== latin ==");
++eq("Latin vowel Ada 이/가", R("Ada{이/가}"), "Ada가");
++eq("Latin n Ann 을/를", R("Ann{을/를}"), "Ann을");
++eq("Latin -ne Jane 은/는", R("Jane{은/는}"), "Jane은");
++eq("Latin l Bell 으로/로", R("Bell{으로/로}"), "Bell로");
++eq("Latin r Peter 와/과", R("Peter{과/와}"), "Peter와");
++eq("Latin acronym HP 이/가", R("HP{이/가}"), "HP가");
++eq("Latin acronym SL 을/를", R("SL{을/를}"), "SL을");
++eq("Latin unknown Bob -> dual", R("Bob{을/를}"), "Bob을(를)");
++console.log("== punctuation / fallback ==");
++eq("trailing ) skipped", R("밧줄(+1){을/를}"), "밧줄(+1)을");
++eq("trailing quote skipped", R("\"고양이\"{을/를}"), "\"고양이\"를");
++eq("trailing ” skipped", R("“수갑”{이/가}"), "“수갑”이");
++eq("unknown (kana) -> dual 을(를)", R("ネコ{을/를}"), "ネコ을(를)");
++eq("unknown -> dual (으)로", R("ネコ{으로/로}"), "ネコ(으)로");
++eq("unknown -> dual (이)나", R("ネコ{이나/나}"), "ネコ(이)나");
++eq("marker at start -> dual", R("{이/가} 있다"), "이(가) 있다");
++eq("space before marker -> dual", R("고양이 {을/를}"), "고양이 을(를)");
++eq("no marker passthrough", R("고양이가 SPEAKER를 묶습니다."), "고양이가 SPEAKER를 묶습니다.");
++eq("${Param} untouched", R("${EName}이 ${you}를"), "${EName}이 ${you}를");
++eq("unknown pair left as is", R("고양이{가/나}"), "고양이{가/나}");
++eq("English braces untouched", R("Use {item} now {a/b}"), "Use {item} now {a/b}");
++eq("multiple markers in one line", R("메이드{이/가} 밧줄{으로/로} 고양이{을/를} 묶고 수갑{과/와} 1{을/를} 씁니다."),
++	"메이드가 밧줄로 고양이를 묶고 수갑과 1을 씁니다.");
++eq("consecutive markers {으로/로}{은/는}", R("밧줄{으로/로}{은/는}"), "밧줄로는");
++eq("idempotent", R(R("고양이{을/를}")), "고양이를");
++eq("empty string", R(""), "");
++console.log("== language gate ==");
++eq("KR finalize resolves", F("고양이{을/를}"), "고양이를");
++kctx.TranslationLanguage = "EN";
++eq("EN finalize passthrough", F("고양이{을/를}"), "고양이{을/를}");
++kctx.TranslationLanguage = "CN";
++eq("CN finalize passthrough", F("猫{을/를}"), "猫{을/를}");
++kctx.TranslationLanguage = "KR";
++
++console.log("== wrap ==");
++const W = (s, cols) => vm.runInContext("KDWordWrapSpaced", kctx)(s, cols);
++const text = "메이드가 당신의 손목을 등 뒤로 단단히 묶었습니다.";
++const wrapped = W(text, 20);
++console.log("     " + JSON.stringify(wrapped));
++eq("wraps on spaces only", wrapped.split("\n").every((l) => text.includes(l)), true);
++eq("no line exceeds 20 columns", wrapped.split("\n").every((l) => [...l].reduce((a, c) => a + (/[가-힣]/.test(c) ? 2 : 1), 0) <= 20), true);
++eq("no word split", wrapped.replace(/\n/g, " "), text);
++eq("exact output (22 cols would overflow)", wrapped, "메이드가 당신의\n손목을 등 뒤로\n단단히 묶었습니다.");
++eq("short text unchanged", W("짧은 문장", 20), "짧은 문장");
++eq("existing \\n kept", W("첫 줄\n둘째 줄", 20), "첫 줄\n둘째 줄");
++eq("literal \\\\n converted", W("첫 줄\\n둘째 줄", 20), "첫 줄\n둘째 줄");
++eq("over-long word hard-broken", W("가나다라마바사아자차카타파하", 10), "가나다라마\n바사아자차\n카타파하");
++eq("over-long word after short word", W("앞 가나다라마바사아", 10), "앞\n가나다라마\n바사아");
++eq("marker not split by hard break", W("가나다라{을/를}마바", 10), "가나다라{을/를}\n마바");
++eq("mixed ASCII counts as 1 column", W("HP 100 회복 SP 50 회복", 12), "HP 100 회복\nSP 50 회복");
++
++console.log(`\n${count - failures}/${count} passed`);
++process.exit(failures ? 1 : 0);
+diff --git a/tsconfig.json b/tsconfig.json
+index 55aa74d779eff859583baca04fbd17a7a53b8115..2bd014b9508b3cf8c997b701dda5e5b78d83ed0a 100644
+--- a/tsconfig.json
++++ b/tsconfig.json
+@@ -18,6 +18,7 @@
+         "Scripts/Drawing.ts",
+         "Scripts/Character.ts",
+         "Scripts/Text.ts",
++        "Scripts/TextKorean.ts",
+         "Scripts/Inventory.ts",
+         "Scripts/Element.ts",
+         "Scripts/Translation.ts",

@@ -1,0 +1,214 @@
+diff --git a/Game/src/base/KinkyDungeon.ts b/Game/src/base/KinkyDungeon.ts
+index c4674fa07619bd2eae6c26b0e827338a6e89bc5a..dfdc2c2669514a832959b4bace5da0a84fc07c6e 100644
+--- a/Game/src/base/KinkyDungeon.ts
++++ b/Game/src/base/KinkyDungeon.ts
+@@ -8494,7 +8494,7 @@ function downloadFile(filename: string, text: string) {
+ 	const link = document.createElement('a');
+ 	link.href = url;
+ 	link.download = filename;
+-	link.textContent = 'Download Save';
++	link.textContent = TextGet("KDDownloadSave");
+ 
+ 	// Trigger a click event on the link to prompt the user to download
+ 	const clickEvent = new MouseEvent('click', {
+@@ -8643,7 +8643,7 @@ async function KDSaveBackupDialog(filename: string, text: string) {
+ 			const link = document.createElement('a');
+ 			link.href = url;
+ 			link.download = filename;
+-			link.textContent = 'Download Full Backup';
++			link.textContent = TextGet("KDDownloadFullBackup");
+ 
+ 			// Trigger a click event on the link to prompt the user to download
+ 			const clickEvent = new MouseEvent('click', {
+diff --git a/Game/src/effect/KinkyDungeonEvents.ts b/Game/src/effect/KinkyDungeonEvents.ts
+index de0a98cc430a247e4e3ab30b1b2fe24833726fb7..c0562f91086180e48ab82521306c493098a137c3 100644
+--- a/Game/src/effect/KinkyDungeonEvents.ts
++++ b/Game/src/effect/KinkyDungeonEvents.ts
+@@ -7785,7 +7785,7 @@ let KDEventMapSpell: Record<string, Record<string, (e: KinkyDungeonEvent, spell:
+ 
+ 
+ 						let amnt = KDChangeWill(spell.name, "spell", "cast", -e.cost, false, 0);
+-						KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, `${Math.round(amnt * 10)} WP`, KDBaseRed, 3);
++						KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, `${Math.round(amnt * 10)} ` + TextGet("KDWP"), KDBaseRed, 3);
+ 						KinkyDungeonSendTextMessage(10, TextGet("KDDesperateStruggle_Yes"), KDBaseOrange, 2, true);
+ 						KinkyDungeonMakeNoise(e.dist, player.x, player.y);
+ 					} else {
+diff --git a/Game/src/faction/KinkyDungeonReputation.ts b/Game/src/faction/KinkyDungeonReputation.ts
+index b05c9c4cddf925dc8c7cade9cbd902677651e28b..f1c18de2e89698d883322b053bbddb3b8bae6c1f 100644
+--- a/Game/src/faction/KinkyDungeonReputation.ts
++++ b/Game/src/faction/KinkyDungeonReputation.ts
+@@ -277,7 +277,7 @@ function KinkyDungeonChangeFactionRep(Rep: string, Amount: number): boolean {
+ 
+ 	if (curr != last) {
+ 		let amount = 0.5*(Amount > 0 ? Math.ceil : Math.floor)((curr - last)*10000)/100; // 0.5% due to the fact that the scale is -1 to +1 but it gets mapped from 0 to 100%
+-		KinkyDungeonSendFloater({x: 1100, y: 800 - KDRecentRepIndex * KDFloaterSpacingOverride}, `${amount > 0 ? '+' : ''}${amount}% ${TextGet("KinkyDungeonFaction" + Rep)} rep`, KDBaseWhite, 5, true);
++		KinkyDungeonSendFloater({x: 1100, y: 800 - KDRecentRepIndex * KDFloaterSpacingOverride}, TextGet("KDFloaterReputation").replace("AMNT", `${amount > 0 ? '+' : ''}${amount}`).replace("FCTN", TextGet("KinkyDungeonFaction" + Rep)), KDBaseWhite, 5, true);
+ 		KDRecentRepIndex += 1;
+ 	}
+ 
+diff --git a/Game/src/item/KinkyDungeonLoot.ts b/Game/src/item/KinkyDungeonLoot.ts
+index 41a06474c69b30687767ece53ade7707aad23ad3..80ed01f4c30332af3dd55440a61a883c6ea92220 100644
+--- a/Game/src/item/KinkyDungeonLoot.ts
++++ b/Game/src/item/KinkyDungeonLoot.ts
+@@ -473,7 +473,7 @@ function KinkyDungeonLootEvent(Loot: any, Floor: number, Replacemsg: string, Loc
+ 	else if (Loot.name == "spell_points") {
+ 		let amount = 1;
+ 		KinkyDungeonSpellPoints += amount;
+-		KinkyDungeonSendFloater({x: 1100, y: 800 - KDRecentRepIndex * KDFloaterSpacingOverride}, `+${amount} Spell Points!!!`, KDBaseLightBlue, 5, true);
++		KinkyDungeonSendFloater({x: 1100, y: 800 - KDRecentRepIndex * KDFloaterSpacingOverride}, TextGet("KDFloaterSpellPoints").replace("AMNT", "" + amount), KDBaseLightBlue, 5, true);
+ 		KDRecentRepIndex += 1;
+ 		if (Replacemsg)
+ 			Replacemsg = Replacemsg.replace("AMOUNT", "" + amount);
+@@ -964,7 +964,7 @@ function KinkyDungeonAddGold(value: number) {
+ 		KinkyDungeonGold += value;
+ 		//if (ArcadeDeviousChallenge && KinkyDungeonDeviousDungeonAvailable()) CharacterChangeMoney(Player, Math.round(value/10));
+ 		let pre = value >= 0 ? "+" : "";
+-		KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, pre + `${value} GP`, KDBaseWhite, 3.5);
++		KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, pre + `${value} ` + TextGet("KDFloaterUnitGP"), KDBaseWhite, 3.5);
+ 	} else KinkyDungeonSendActionMessage(10, TextGet("KDGoldOverflowError"), KDBaseWhite, 4);
+ 
+ }
+diff --git a/Game/src/magic/KinkyDungeonMagic.ts b/Game/src/magic/KinkyDungeonMagic.ts
+index cd420803bdcaaf483b09bb83c435c27e6e7f1dc4..663be9b489de94e8c525eca5f70a17418481a9a6 100644
+--- a/Game/src/magic/KinkyDungeonMagic.ts
++++ b/Game/src/magic/KinkyDungeonMagic.ts
+@@ -3171,8 +3171,9 @@ function KDDrawSpellInfo(showbg: boolean, xOffset: number, yOffset: number, spel
+ 					return true;
+ 				}, true, 
+ 					canvasOffsetX_ui + xOffset + 640*KinkyDungeonBookScale * 0.5 - 175, 
+-					canvasOffsetY_ui + yOffset - 55 + 483*KinkyDungeonBookScale, 375, 45, TextGet("KinkyDungeonSpellCastFromBook")
+-					.replace("XXX", KinkyDungeonStatsChoice.has("Disorganized") ? "3" : (KinkyDungeonStatsChoice.has("QuickDraw") ? "No" : "1")), KDBaseWhite, "", "", 
++					canvasOffsetY_ui + yOffset - 55 + 483*KinkyDungeonBookScale, 375, 45, (!KinkyDungeonStatsChoice.has("Disorganized") && KinkyDungeonStatsChoice.has("QuickDraw"))
++					? TextGet("KinkyDungeonSpellCastFromBookNoDelay")
++					: TextGet("KinkyDungeonSpellCastFromBook").replace("XXX", KinkyDungeonStatsChoice.has("Disorganized") ? "3" : "1"), KDBaseWhite, "", "", 
+ 					false, true, KDButtonColor, undefined, undefined, 
+ 					{zIndex: zIndexOffset + 130});
+ 		} else if (showExtra) {
+diff --git a/Game/src/map/KinkyDungeonShrine.ts b/Game/src/map/KinkyDungeonShrine.ts
+index 52659964a0b09973f7cc10331072be4160eeeb56..715b045b8411ec48b98b537e9f88906bc3b81aba 100644
+--- a/Game/src/map/KinkyDungeonShrine.ts
++++ b/Game/src/map/KinkyDungeonShrine.ts
+@@ -962,7 +962,7 @@ function KinkyDungeonDrawPerkOrb() {
+ 					y: parseInt(pshrine.split(",")[1]),
+ 				});
+                
+-            }, true, KDModalArea_x + (360 * i) + 50, KDModalArea_y + 630, 250, 60, "Accept", KDBaseWhite, undefined, undefined, undefined, undefined, undefined, undefined, undefined, {
++            }, true, KDModalArea_x + (360 * i) + 50, KDModalArea_y + 630, 250, 60, TextGet("KDPerkOrbAccept"), KDBaseWhite, undefined, undefined, undefined, undefined, undefined, undefined, undefined, {
+                 zIndex: 60.5
+             });
+         }
+diff --git a/Game/src/player/KDPlayerTitles.ts b/Game/src/player/KDPlayerTitles.ts
+index c27a6e74f3c6b79b2cbdcdee4f09c7bc86ad19d6..c21464d9672775dfc162b766da927d56b35e4329 100644
+--- a/Game/src/player/KDPlayerTitles.ts
++++ b/Game/src/player/KDPlayerTitles.ts
+@@ -143,7 +143,7 @@ function KinkyDungeonDrawTitles() {
+             alpha: 0.9
+         });
+     }
+-    let loreName = ((KDTitleTabCurrentTitle != "None") && (KDTitleTabCurrentTitle != "???")) ? TextGet(`KDPlayerTitle_${KDTitleTabCurrentTitleSelected}`) : "Unknown"
++    let loreName = ((KDTitleTabCurrentTitle != "None") && (KDTitleTabCurrentTitle != "???")) ? TextGet(`KDPlayerTitle_${KDTitleTabCurrentTitleSelected}`) : TextGet("KDPlayerTitleUnknown")
+     let loreOrig = ((KDTitleTabCurrentDesc != "None") ? TextGet(`KDPlayerTitleDesc_${KDTitleTabCurrentTitleSelected}`) : "").split(/\||\\n|\n/)
+     let lore = [];
+     let mult = KDGetFontMult();
+diff --git a/Game/src/player/KinkyDungeonStats.ts b/Game/src/player/KinkyDungeonStats.ts
+index e252f850cb10c9168ef0e98b86ea4074a29593b4..478ce0407101814a8a65fce375d2125f487d94bb 100644
+--- a/Game/src/player/KinkyDungeonStats.ts
++++ b/Game/src/player/KinkyDungeonStats.ts
+@@ -1251,7 +1251,7 @@ function KDChangeStamina(src: string, type: string, trig: string, Amount: number
+ 	if (KinkyDungeonStatStamina < 0) KinkyDungeonStatStamina = 0;
+ 	if (!NoFloater && Math.abs(KDOrigStamina - Math.floor(KinkyDungeonStatStamina * 10)) >= 0.99) {
+ 		KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, Math.floor(KinkyDungeonStatStamina * 10) - KDOrigStamina,
+-		"#44ff66", undefined, undefined, " sp", undefined, Amount > 0 ? "+" : undefined);
++		"#44ff66", undefined, undefined, " " + TextGet("KDFloaterUnitSP"), undefined, Amount > 0 ? "+" : undefined);
+ 		KDOrigStamina = Math.floor(KinkyDungeonStatStamina * 10);
+ 	}
+ 	if (Pause) {
+@@ -1330,7 +1330,7 @@ function KDChangeMana(src: string, type: string, trig: string, Amount: number,
+ 	}
+ 	if (!NoFloater && Math.abs(KDOrigMana - Math.floor(KinkyDungeonStatMana * 10)) >= 0.99) {
+ 		KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, Math.floor(KinkyDungeonStatMana * 10) - KDOrigMana,
+-		"#4499ff", undefined, undefined, " mp", undefined, Amount > 0 ? "+" : undefined);
++		"#4499ff", undefined, undefined, " " + TextGet("KDFloaterUnitMP"), undefined, Amount > 0 ? "+" : undefined);
+ 		KDOrigMana = Math.floor(KinkyDungeonStatMana * 10);
+ 	}
+ 	if (Pause) {
+@@ -1382,7 +1382,7 @@ function KDChangeWill(src: string, type: string, trig: string, Amount: number, N
+ 	KinkyDungeonStatWill = Math.min(Math.max(minLevel, KinkyDungeonStatWill), KinkyDungeonStatWillMax);
+ 	if (!NoFloater && Math.abs(KDOrigWill - Math.floor(KinkyDungeonStatWill * 10)) >= 0.99) {
+ 		KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, Math.floor(KinkyDungeonStatWill * 10) - KDOrigWill,
+-		"#ff4444", Amount > 0 ? 5 : undefined, undefined, " wp", undefined, Amount > 0 ? "+" : undefined);
++		"#ff4444", Amount > 0 ? 5 : undefined, undefined, " " + TextGet("KDFloaterUnitWP"), undefined, Amount > 0 ? "+" : undefined);
+ 		KDOrigWill = Math.floor(KinkyDungeonStatWill * 10);
+ 	}
+ 
+@@ -1446,7 +1446,7 @@ function KDChangeBalanceSrc(src: string, type: string, trig: string, Amount: num
+ 	KinkyDungeonSendEvent("afterChangeBalance", data);
+ 	if (!NoFloater && Math.abs(KDOrigBalance - Math.floor(KDGameData.Balance * 100)) >= 0.99) {
+ 		KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, Math.floor(KDGameData.Balance * 100) - KDOrigBalance,
+-		"#ffff44", undefined, undefined, " balance", undefined, Amount > 0 ? "+" : undefined);
++		"#ffff44", undefined, undefined, " " + TextGet("KDFloaterUnitBalance"), undefined, Amount > 0 ? "+" : undefined);
+ 		KDOrigBalance = Math.floor(KDGameData.Balance * 100);
+ 	}
+ 
+@@ -1491,7 +1491,7 @@ function KDChangeCharge(src: string, type: string, trig: string, Amount: number,
+ 	KinkyDungeonSendEvent("afterChangeCharge", data);
+ 	if (!NoFloater && Math.abs(KDOrigCharge - Math.floor(KDGameData.AncientEnergyLevel * 1000)) >= 0.99) {
+ 		KinkyDungeonSendFloater(KinkyDungeonPlayerEntity, Math.floor(KDGameData.AncientEnergyLevel * 1000) - KDOrigCharge,
+-		"#ffff44", undefined, undefined, " charge", undefined, Amount > 0 ? "+" : undefined);
++		"#ffff44", undefined, undefined, " " + TextGet("KDFloaterUnitCharge"), undefined, Amount > 0 ? "+" : undefined);
+ 		KDOrigCharge = Math.floor(KDGameData.AncientEnergyLevel * 1000);
+ 	}
+ 
+diff --git a/Game/src/player/wardrobe/KDWardrobe.ts b/Game/src/player/wardrobe/KDWardrobe.ts
+index 2c1c288029efcc906440c6b4d4973547556f1377..64d618472b7cef54a3a25c609fae24b5cdfa8ab5 100644
+--- a/Game/src/player/wardrobe/KDWardrobe.ts
++++ b/Game/src/player/wardrobe/KDWardrobe.ts
+@@ -3046,7 +3046,7 @@ function KDWToolsDrawSettingsMenu(X, Y, C, Model, Width) {
+ 		KDDrawnElements.delete("KDPropField"+field);
+ 	}
+ 	let II = 0;
+-	KDWToolsDrawOptionEntry(X+5, Y+5 + 45*II++, Width-10, 40, TextGet("KDWToolsToggleScrollModeText") + KDWToolsToggleScrollMode,
++	KDWToolsDrawOptionEntry(X+5, Y+5 + 45*II++, Width-10, 40, TextGet("KDWToolsToggleScrollModeText") + TextGet("KDWToolsToggleScrollMode_" + KDWToolsToggleScrollMode.replace(/ /g, "")),
+ 		() => {	KDWToolsToggleScrollModeIndex = (KDWToolsToggleScrollModes.length + KDWToolsToggleScrollModeIndex - 1) % KDWToolsToggleScrollModes.length;
+ 				KDWToolsToggleScrollMode = KDWToolsToggleScrollModes[KDWToolsToggleScrollModeIndex];
+ 				localStorage.setItem("WToolsScrollMode", KDWToolsToggleScrollModeIndex + '');
+@@ -3060,7 +3060,7 @@ function KDWToolsDrawSettingsMenu(X, Y, C, Model, Width) {
+ 				//console.log("WardrobeTools.ks - KDWToolsToggleScrollMode: " + KDWToolsToggleScrollMode)
+ 				},
+ 		zIndex, 0.5);
+-	KDWToolsDrawOptionEntry(X+5, Y+5 + 45*II++, Width-10, 40, TextGet("KDWToolsLayerAbbrText") + KDWToolsLayerAbbrMode,
++	KDWToolsDrawOptionEntry(X+5, Y+5 + 45*II++, Width-10, 40, TextGet("KDWToolsLayerAbbrText") + TextGet("KDWToolsLayerAbbrMode_" + KDWToolsLayerAbbrMode),
+ 		() => {	KDWToolsLayerAbbrModeIndex = (KDWToolsLayerAbbrModes.length + KDWToolsLayerAbbrModeIndex - 1) % KDWToolsLayerAbbrModes.length;
+ 				KDWToolsLayerAbbrMode = KDWToolsLayerAbbrModes[KDWToolsLayerAbbrModeIndex];
+ 				localStorage.setItem("WToolsLayerAbbr", KDWToolsLayerAbbrModeIndex + '');
+diff --git a/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv b/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv
+index 1e7fd67c7d8a5fb99627935af291da4d13f3513c..abe82f8bf9aabdbd5ee138103dd342b1ac95aa4b 100644
+--- a/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv
++++ b/Screens/MiniGame/KinkyDungeon/Text_KinkyDungeon.csv
+@@ -35301,4 +35301,23 @@ KDRestartTestState_TileEditor,Return to Tile Editor
+ KDNoDamage,no damage
+ 
+ KDTogglePlayerThirdPerson,Player character referenced in third person
+-KDToggleDescPlayerThirdPerson,Uses the third person to refer to the player ('Ada attacks the slime') instead of second person ('You attack the slime')
+\ No newline at end of file
++KDToggleDescPlayerThirdPerson,Uses the third person to refer to the player ('Ada attacks the slime') instead of second person ('You attack the slime')
++
++KDFloaterUnitSP,sp
++KDFloaterUnitMP,mp
++KDFloaterUnitWP,wp
++KDFloaterUnitBalance,balance
++KDFloaterUnitCharge,charge
++KDFloaterUnitGP,GP
++KDFloaterSpellPoints,+AMNT Spell Points!!!
++KDFloaterReputation,AMNT% FCTN rep
++KDPerkOrbAccept,Accept
++KDPlayerTitleUnknown,Unknown
++KinkyDungeonSpellCastFromBookNoDelay,Cast From Book (no turn delay)
++KDWToolsToggleScrollMode_LayerBonus,Layer Bonus
++KDWToolsToggleScrollMode_Rotation,Rotation
++KDWToolsToggleScrollMode_Scale,Scale
++KDWToolsLayerAbbrMode_Short,Short
++KDWToolsLayerAbbrMode_Full,Full
++KDDownloadSave,Download Save
++KDDownloadFullBackup,Download Full Backup
+\ No newline at end of file

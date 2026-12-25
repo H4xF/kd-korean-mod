@@ -1,0 +1,4 @@
+/out/
+/game/
+__pycache__/
+*.pyc

@@ -1,0 +1,582 @@
+{
+ "note": "Runtime-only keys: KinkyDungeonDupeRestraintText copies the base restraint text into these cursed-variant keys at load time (not in the CSV). Register the base key Korean under each variant key.",
+ "count": 144,
+ "entries": {
+  "RestraintBracersMimic": {
+   "base": "RestraintBracers",
+   "ko": "강철 견갑"
+  },
+  "RestraintBracersMimicDesc": {
+   "base": "RestraintBracersDesc",
+   "ko": "평범한 모험가를 위한 믿음직한 보호구입니다."
+  },
+  "RestraintBracersMimicDesc2": {
+   "base": "RestraintBracersDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintBracersMimicHoly": {
+   "base": "RestraintBracers",
+   "ko": "강철 견갑"
+  },
+  "RestraintBracersMimicHolyDesc": {
+   "base": "RestraintBracersDesc",
+   "ko": "평범한 모험가를 위한 믿음직한 보호구입니다."
+  },
+  "RestraintBracersMimicHolyDesc2": {
+   "base": "RestraintBracersDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintBracersShibari": {
+   "base": "RestraintBracers",
+   "ko": "강철 견갑"
+  },
+  "RestraintBracersShibariDesc": {
+   "base": "RestraintBracersDesc",
+   "ko": "평범한 모험가를 위한 믿음직한 보호구입니다."
+  },
+  "RestraintBracersShibariDesc2": {
+   "base": "RestraintBracersDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintBreastplateMimic": {
+   "base": "RestraintBreastplate",
+   "ko": "흉갑"
+  },
+  "RestraintBreastplateMimicDesc": {
+   "base": "RestraintBreastplateDesc",
+   "ko": "바위처럼 단단하고 몸에 딱 맞습니다."
+  },
+  "RestraintBreastplateMimicDesc2": {
+   "base": "RestraintBreastplateDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다. 은신 능력을 감소시킵니다."
+  },
+  "RestraintBreastplateMimicHoly": {
+   "base": "RestraintBreastplate",
+   "ko": "흉갑"
+  },
+  "RestraintBreastplateMimicHolyDesc": {
+   "base": "RestraintBreastplateDesc",
+   "ko": "바위처럼 단단하고 몸에 딱 맞습니다."
+  },
+  "RestraintBreastplateMimicHolyDesc2": {
+   "base": "RestraintBreastplateDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다. 은신 능력을 감소시킵니다."
+  },
+  "RestraintBreastplateShibari": {
+   "base": "RestraintBreastplate",
+   "ko": "흉갑"
+  },
+  "RestraintBreastplateShibariDesc": {
+   "base": "RestraintBreastplateDesc",
+   "ko": "바위처럼 단단하고 몸에 딱 맞습니다."
+  },
+  "RestraintBreastplateShibariDesc2": {
+   "base": "RestraintBreastplateDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다. 은신 능력을 감소시킵니다."
+  },
+  "RestraintBustierMimic": {
+   "base": "RestraintBustier",
+   "ko": "모험용 코르셋"
+  },
+  "RestraintBustierMimicDesc": {
+   "base": "RestraintBustierDesc",
+   "ko": "당신의 장기와 패션 감각을 모두 보호해 줍니다."
+  },
+  "RestraintBustierMimicDesc2": {
+   "base": "RestraintBustierDesc2",
+   "ko": "유연성을 대가로 적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintBustierMimicHoly": {
+   "base": "RestraintBustier",
+   "ko": "모험용 코르셋"
+  },
+  "RestraintBustierMimicHolyDesc": {
+   "base": "RestraintBustierDesc",
+   "ko": "당신의 장기와 패션 감각을 모두 보호해 줍니다."
+  },
+  "RestraintBustierMimicHolyDesc2": {
+   "base": "RestraintBustierDesc2",
+   "ko": "유연성을 대가로 적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintBustierShibari": {
+   "base": "RestraintBustier",
+   "ko": "모험용 코르셋"
+  },
+  "RestraintBustierShibariDesc": {
+   "base": "RestraintBustierDesc",
+   "ko": "당신의 장기와 패션 감각을 모두 보호해 줍니다."
+  },
+  "RestraintBustierShibariDesc2": {
+   "base": "RestraintBustierDesc2",
+   "ko": "유연성을 대가로 적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintCapeMimic": {
+   "base": "RestraintCape",
+   "ko": "순찰자의 망토"
+  },
+  "RestraintCapeMimicDesc": {
+   "base": "RestraintCapeDesc",
+   "ko": "이끼와 양치류 등등의 힘이 깃들어 있습니다."
+  },
+  "RestraintCapeMimicDesc2": {
+   "base": "RestraintCapeDesc2",
+   "ko": "회피 +25. 은신 능력을 소폭 증가시킵니다."
+  },
+  "RestraintCapeMimicHoly": {
+   "base": "RestraintCape",
+   "ko": "순찰자의 망토"
+  },
+  "RestraintCapeMimicHolyDesc": {
+   "base": "RestraintCapeDesc",
+   "ko": "이끼와 양치류 등등의 힘이 깃들어 있습니다."
+  },
+  "RestraintCapeMimicHolyDesc2": {
+   "base": "RestraintCapeDesc2",
+   "ko": "회피 +25. 은신 능력을 소폭 증가시킵니다."
+  },
+  "RestraintCapeShibari": {
+   "base": "RestraintCape",
+   "ko": "순찰자의 망토"
+  },
+  "RestraintCapeShibariDesc": {
+   "base": "RestraintCapeDesc",
+   "ko": "이끼와 양치류 등등의 힘이 깃들어 있습니다."
+  },
+  "RestraintCapeShibariDesc2": {
+   "base": "RestraintCapeDesc2",
+   "ko": "회피 +25. 은신 능력을 소폭 증가시킵니다."
+  },
+  "RestraintChainBikiniMimic": {
+   "base": "RestraintChainBikini",
+   "ko": "쇄자갑 비키니"
+  },
+  "RestraintChainBikiniMimicDesc": {
+   "base": "RestraintChainBikiniDesc",
+   "ko": "어쨌든 중요한 부위는 가려 줍니다."
+  },
+  "RestraintChainBikiniMimicDesc2": {
+   "base": "RestraintChainBikiniDesc2",
+   "ko": "속박 저항 +20. 전기를 전도합니다."
+  },
+  "RestraintChainBikiniMimicHoly": {
+   "base": "RestraintChainBikini",
+   "ko": "쇄자갑 비키니"
+  },
+  "RestraintChainBikiniMimicHolyDesc": {
+   "base": "RestraintChainBikiniDesc",
+   "ko": "어쨌든 중요한 부위는 가려 줍니다."
+  },
+  "RestraintChainBikiniMimicHolyDesc2": {
+   "base": "RestraintChainBikiniDesc2",
+   "ko": "속박 저항 +20. 전기를 전도합니다."
+  },
+  "RestraintChainBikiniShibari": {
+   "base": "RestraintChainBikini",
+   "ko": "쇄자갑 비키니"
+  },
+  "RestraintChainBikiniShibariDesc": {
+   "base": "RestraintChainBikiniDesc",
+   "ko": "어쨌든 중요한 부위는 가려 줍니다."
+  },
+  "RestraintChainBikiniShibariDesc2": {
+   "base": "RestraintChainBikiniDesc2",
+   "ko": "속박 저항 +20. 전기를 전도합니다."
+  },
+  "RestraintChainTunicMimic": {
+   "base": "RestraintChainTunic",
+   "ko": "쇄자갑 민소매"
+  },
+  "RestraintChainTunicMimicDesc": {
+   "base": "RestraintChainTunicDesc",
+   "ko": "거추장스럽지만 효과적입니다!"
+  },
+  "RestraintChainTunicMimicDesc2": {
+   "base": "RestraintChainTunicDesc2",
+   "ko": "방어력 +10과 적의 공격에 대한 보호를 제공합니다. 은신/회피율을 감소시키고 몸부림을 더 어렵게 만듭니다."
+  },
+  "RestraintChainTunicMimicHoly": {
+   "base": "RestraintChainTunic",
+   "ko": "쇄자갑 민소매"
+  },
+  "RestraintChainTunicMimicHolyDesc": {
+   "base": "RestraintChainTunicDesc",
+   "ko": "거추장스럽지만 효과적입니다!"
+  },
+  "RestraintChainTunicMimicHolyDesc2": {
+   "base": "RestraintChainTunicDesc2",
+   "ko": "방어력 +10과 적의 공격에 대한 보호를 제공합니다. 은신/회피율을 감소시키고 몸부림을 더 어렵게 만듭니다."
+  },
+  "RestraintChainTunicShibari": {
+   "base": "RestraintChainTunic",
+   "ko": "쇄자갑 민소매"
+  },
+  "RestraintChainTunicShibariDesc": {
+   "base": "RestraintChainTunicDesc",
+   "ko": "거추장스럽지만 효과적입니다!"
+  },
+  "RestraintChainTunicShibariDesc2": {
+   "base": "RestraintChainTunicDesc2",
+   "ko": "방어력 +10과 적의 공격에 대한 보호를 제공합니다. 은신/회피율을 감소시키고 몸부림을 더 어렵게 만듭니다."
+  },
+  "RestraintChainTunicSkimpy": {
+   "base": "RestraintChainTunic",
+   "ko": "쇄자갑 민소매"
+  },
+  "RestraintChainTunicSkimpyDesc": {
+   "base": "RestraintChainTunicDesc",
+   "ko": "거추장스럽지만 효과적입니다!"
+  },
+  "RestraintChainTunicSkimpyDesc2": {
+   "base": "RestraintChainTunicDesc2",
+   "ko": "방어력 +10과 적의 공격에 대한 보호를 제공합니다. 은신/회피율을 감소시키고 몸부림을 더 어렵게 만듭니다."
+  },
+  "RestraintGauntletsMimic": {
+   "base": "RestraintGauntlets",
+   "ko": "건틀릿"
+  },
+  "RestraintGauntletsMimicDesc": {
+   "base": "RestraintGauntletsDesc",
+   "ko": "강철 같은 악력을 지닌 장갑입니다."
+  },
+  "RestraintGauntletsMimicDesc2": {
+   "base": "RestraintGauntletsDesc2",
+   "ko": "방어력 +5와 적의 공격에 대한 약간의 보호 효과를 제공합니다. 공격 시 소음이 발생합니다."
+  },
+  "RestraintGauntletsMimicHoly": {
+   "base": "RestraintGauntlets",
+   "ko": "건틀릿"
+  },
+  "RestraintGauntletsMimicHolyDesc": {
+   "base": "RestraintGauntletsDesc",
+   "ko": "강철 같은 악력을 지닌 장갑입니다."
+  },
+  "RestraintGauntletsMimicHolyDesc2": {
+   "base": "RestraintGauntletsDesc2",
+   "ko": "방어력 +5와 적의 공격에 대한 약간의 보호 효과를 제공합니다. 공격 시 소음이 발생합니다."
+  },
+  "RestraintLeatherBootsMimic": {
+   "base": "RestraintLeatherBoots",
+   "ko": "생가죽 장화"
+  },
+  "RestraintLeatherBootsMimicDesc": {
+   "base": "RestraintLeatherBootsDesc",
+   "ko": "온갖 말썽 속으로 걸어 들어가기 위한 신발입니다!"
+  },
+  "RestraintLeatherBootsMimicDesc2": {
+   "base": "RestraintLeatherBootsDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintLeatherBootsMimicHoly": {
+   "base": "RestraintLeatherBoots",
+   "ko": "생가죽 장화"
+  },
+  "RestraintLeatherBootsMimicHolyDesc": {
+   "base": "RestraintLeatherBootsDesc",
+   "ko": "온갖 말썽 속으로 걸어 들어가기 위한 신발입니다!"
+  },
+  "RestraintLeatherBootsMimicHolyDesc2": {
+   "base": "RestraintLeatherBootsDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintLeatherGlovesMimic": {
+   "base": "RestraintLeatherGloves",
+   "ko": "가죽 장갑"
+  },
+  "RestraintLeatherGlovesMimicDesc": {
+   "base": "RestraintLeatherGlovesDesc",
+   "ko": "멋스럽게 당신을 보호합니다."
+  },
+  "RestraintLeatherGlovesMimicDesc2": {
+   "base": "RestraintLeatherGlovesDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintLeatherGlovesMimicHoly": {
+   "base": "RestraintLeatherGloves",
+   "ko": "가죽 장갑"
+  },
+  "RestraintLeatherGlovesMimicHolyDesc": {
+   "base": "RestraintLeatherGlovesDesc",
+   "ko": "멋스럽게 당신을 보호합니다."
+  },
+  "RestraintLeatherGlovesMimicHolyDesc2": {
+   "base": "RestraintLeatherGlovesDesc2",
+   "ko": "적의 공격에 대한 약간의 보호 효과를 제공합니다."
+  },
+  "RestraintMageArmorMimic": {
+   "base": "RestraintMageArmor",
+   "ko": "마법사의 장포"
+  },
+  "RestraintMageArmorMimicDesc": {
+   "base": "RestraintMageArmorDesc",
+   "ko": "내가 힘을 가졌다!"
+  },
+  "RestraintMageArmorMimicDesc2": {
+   "base": "RestraintMageArmorDesc2",
+   "ko": "주문 피해 +30% 및 마법 방어력 +10"
+  },
+  "RestraintMageArmorMimicHoly": {
+   "base": "RestraintMageArmor",
+   "ko": "마법사의 장포"
+  },
+  "RestraintMageArmorMimicHolyDesc": {
+   "base": "RestraintMageArmorDesc",
+   "ko": "내가 힘을 가졌다!"
+  },
+  "RestraintMageArmorMimicHolyDesc2": {
+   "base": "RestraintMageArmorDesc2",
+   "ko": "주문 피해 +30% 및 마법 방어력 +10"
+  },
+  "RestraintMageArmorShibari": {
+   "base": "RestraintMageArmor",
+   "ko": "마법사의 장포"
+  },
+  "RestraintMageArmorShibariDesc": {
+   "base": "RestraintMageArmorDesc",
+   "ko": "내가 힘을 가졌다!"
+  },
+  "RestraintMageArmorShibariDesc2": {
+   "base": "RestraintMageArmorDesc2",
+   "ko": "주문 피해 +30% 및 마법 방어력 +10"
+  },
+  "RestraintMagicArmbandsMimic": {
+   "base": "RestraintMagicArmbands",
+   "ko": "예언자의 완장"
+  },
+  "RestraintMagicArmbandsMimicDesc": {
+   "base": "RestraintMagicArmbandsDesc",
+   "ko": "약간의 마법이 깃든 재질로 만든 완장입니다."
+  },
+  "RestraintMagicArmbandsMimicDesc2": {
+   "base": "RestraintMagicArmbandsDesc2",
+   "ko": "주문 피해 +5%. 마법 방어력 +5."
+  },
+  "RestraintMagicArmbandsMimicHoly": {
+   "base": "RestraintMagicArmbands",
+   "ko": "예언자의 완장"
+  },
+  "RestraintMagicArmbandsMimicHolyDesc": {
+   "base": "RestraintMagicArmbandsDesc",
+   "ko": "약간의 마법이 깃든 재질로 만든 완장입니다."
+  },
+  "RestraintMagicArmbandsMimicHolyDesc2": {
+   "base": "RestraintMagicArmbandsDesc2",
+   "ko": "주문 피해 +5%. 마법 방어력 +5."
+  },
+  "RestraintMagicArmbandsShibari": {
+   "base": "RestraintMagicArmbands",
+   "ko": "예언자의 완장"
+  },
+  "RestraintMagicArmbandsShibariDesc": {
+   "base": "RestraintMagicArmbandsDesc",
+   "ko": "약간의 마법이 깃든 재질로 만든 완장입니다."
+  },
+  "RestraintMagicArmbandsShibariDesc2": {
+   "base": "RestraintMagicArmbandsDesc2",
+   "ko": "주문 피해 +5%. 마법 방어력 +5."
+  },
+  "RestraintRobeOfChastityMimic": {
+   "base": "RestraintRobeOfChastity",
+   "ko": "정조의 장포"
+  },
+  "RestraintRobeOfChastityMimicDesc": {
+   "base": "RestraintRobeOfChastityDesc",
+   "ko": "신성에서 직접 힘을 끌어오는 마법 레오타드입니다. 위에 다른 옷을 걸치지 않는 한 착용자의 깊은 내면 에너지를 강력한 힘으로 이끌어 내는 직물로 만들어졌습니다."
+  },
+  "RestraintRobeOfChastityMimicDesc2": {
+   "base": "RestraintRobeOfChastityDesc2",
+   "ko": "성기사들의 정숙한 규율을 따르는 자는 40턴마다 욕망이 1%씩 감소하고 턴당 2(+비어 있는 산만함 수치의 3%)의 신성 피해를 입히는 오라를 얻는다고 전해집니다. 근접 범위에 들어온 적에게만 영향을 줍니다. 또한 마력이 통하는 직물이 매우 자극적이어서 모든 출처로부터 얻는 산만함이 50% 증가하고, 소모한 마나의 8%가 욕망으로 전환됩니다."
+  },
+  "RestraintRobeOfChastityMimicHoly": {
+   "base": "RestraintRobeOfChastity",
+   "ko": "정조의 장포"
+  },
+  "RestraintRobeOfChastityMimicHolyDesc": {
+   "base": "RestraintRobeOfChastityDesc",
+   "ko": "신성에서 직접 힘을 끌어오는 마법 레오타드입니다. 위에 다른 옷을 걸치지 않는 한 착용자의 깊은 내면 에너지를 강력한 힘으로 이끌어 내는 직물로 만들어졌습니다."
+  },
+  "RestraintRobeOfChastityMimicHolyDesc2": {
+   "base": "RestraintRobeOfChastityDesc2",
+   "ko": "성기사들의 정숙한 규율을 따르는 자는 40턴마다 욕망이 1%씩 감소하고 턴당 2(+비어 있는 산만함 수치의 3%)의 신성 피해를 입히는 오라를 얻는다고 전해집니다. 근접 범위에 들어온 적에게만 영향을 줍니다. 또한 마력이 통하는 직물이 매우 자극적이어서 모든 출처로부터 얻는 산만함이 50% 증가하고, 소모한 마나의 8%가 욕망으로 전환됩니다."
+  },
+  "RestraintSteelArmorMimic": {
+   "base": "RestraintSteelArmor",
+   "ko": "경량 판금 갑옷"
+  },
+  "RestraintSteelArmorMimicDesc": {
+   "base": "RestraintSteelArmorDesc",
+   "ko": "빛나는 구속... 아니, 갑옷을 입은 기사입니다!"
+  },
+  "RestraintSteelArmorMimicDesc2": {
+   "base": "RestraintSteelArmorDesc2",
+   "ko": "방어력 +5와 높은 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelArmorMimicHoly": {
+   "base": "RestraintSteelArmor",
+   "ko": "경량 판금 갑옷"
+  },
+  "RestraintSteelArmorMimicHolyDesc": {
+   "base": "RestraintSteelArmorDesc",
+   "ko": "빛나는 구속... 아니, 갑옷을 입은 기사입니다!"
+  },
+  "RestraintSteelArmorMimicHolyDesc2": {
+   "base": "RestraintSteelArmorDesc2",
+   "ko": "방어력 +5와 높은 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelArmorShibari": {
+   "base": "RestraintSteelArmor",
+   "ko": "경량 판금 갑옷"
+  },
+  "RestraintSteelArmorShibariDesc": {
+   "base": "RestraintSteelArmorDesc",
+   "ko": "빛나는 구속... 아니, 갑옷을 입은 기사입니다!"
+  },
+  "RestraintSteelArmorShibariDesc2": {
+   "base": "RestraintSteelArmorDesc2",
+   "ko": "방어력 +5와 높은 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelBootsMimic": {
+   "base": "RestraintSteelBoots",
+   "ko": "철갑 장화"
+  },
+  "RestraintSteelBootsMimicDesc": {
+   "base": "RestraintSteelBootsDesc",
+   "ko": "시끄럽지만 멋집니다!"
+  },
+  "RestraintSteelBootsMimicDesc2": {
+   "base": "RestraintSteelBootsDesc2",
+   "ko": "방어력 +5와 적의 공격에 대한 보호를 제공합니다. 은신 능력을 감소시킵니다."
+  },
+  "RestraintSteelBootsMimicHoly": {
+   "base": "RestraintSteelBoots",
+   "ko": "철갑 장화"
+  },
+  "RestraintSteelBootsMimicHolyDesc": {
+   "base": "RestraintSteelBootsDesc",
+   "ko": "시끄럽지만 멋집니다!"
+  },
+  "RestraintSteelBootsMimicHolyDesc2": {
+   "base": "RestraintSteelBootsDesc2",
+   "ko": "방어력 +5와 적의 공격에 대한 보호를 제공합니다. 은신 능력을 감소시킵니다."
+  },
+  "RestraintSteelSkirt2Mimic": {
+   "base": "RestraintSteelSkirt2",
+   "ko": "쇄자갑 치마"
+  },
+  "RestraintSteelSkirt2MimicDesc": {
+   "base": "RestraintSteelSkirt2Desc",
+   "ko": "하복부와 골반 부위를 최적으로 보호해 주는 방어용 의복입니다."
+  },
+  "RestraintSteelSkirt2MimicDesc2": {
+   "base": "RestraintSteelSkirt2Desc2",
+   "ko": "중간 수준의 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelSkirt2MimicHoly": {
+   "base": "RestraintSteelSkirt2",
+   "ko": "쇄자갑 치마"
+  },
+  "RestraintSteelSkirt2MimicHolyDesc": {
+   "base": "RestraintSteelSkirt2Desc",
+   "ko": "하복부와 골반 부위를 최적으로 보호해 주는 방어용 의복입니다."
+  },
+  "RestraintSteelSkirt2MimicHolyDesc2": {
+   "base": "RestraintSteelSkirt2Desc2",
+   "ko": "중간 수준의 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelSkirt2Shibari": {
+   "base": "RestraintSteelSkirt2",
+   "ko": "쇄자갑 치마"
+  },
+  "RestraintSteelSkirt2ShibariDesc": {
+   "base": "RestraintSteelSkirt2Desc",
+   "ko": "하복부와 골반 부위를 최적으로 보호해 주는 방어용 의복입니다."
+  },
+  "RestraintSteelSkirt2ShibariDesc2": {
+   "base": "RestraintSteelSkirt2Desc2",
+   "ko": "중간 수준의 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelSkirt2Skimpy": {
+   "base": "RestraintSteelSkirt2",
+   "ko": "쇄자갑 치마"
+  },
+  "RestraintSteelSkirt2SkimpyDesc": {
+   "base": "RestraintSteelSkirt2Desc",
+   "ko": "하복부와 골반 부위를 최적으로 보호해 주는 방어용 의복입니다."
+  },
+  "RestraintSteelSkirt2SkimpyDesc2": {
+   "base": "RestraintSteelSkirt2Desc2",
+   "ko": "중간 수준의 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelSkirtMimic": {
+   "base": "RestraintSteelSkirt",
+   "ko": "철갑 치마"
+  },
+  "RestraintSteelSkirtMimicDesc": {
+   "base": "RestraintSteelSkirtDesc",
+   "ko": "빛나는 구속... 아니, 갑옷을 입은 기사입니다!"
+  },
+  "RestraintSteelSkirtMimicDesc2": {
+   "base": "RestraintSteelSkirtDesc2",
+   "ko": "방어력 +5와 높은 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelSkirtMimicHoly": {
+   "base": "RestraintSteelSkirt",
+   "ko": "철갑 치마"
+  },
+  "RestraintSteelSkirtMimicHolyDesc": {
+   "base": "RestraintSteelSkirtDesc",
+   "ko": "빛나는 구속... 아니, 갑옷을 입은 기사입니다!"
+  },
+  "RestraintSteelSkirtMimicHolyDesc2": {
+   "base": "RestraintSteelSkirtDesc2",
+   "ko": "방어력 +5와 높은 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelSkirtShibari": {
+   "base": "RestraintSteelSkirt",
+   "ko": "철갑 치마"
+  },
+  "RestraintSteelSkirtShibariDesc": {
+   "base": "RestraintSteelSkirtDesc",
+   "ko": "빛나는 구속... 아니, 갑옷을 입은 기사입니다!"
+  },
+  "RestraintSteelSkirtShibariDesc2": {
+   "base": "RestraintSteelSkirtDesc2",
+   "ko": "방어력 +5와 높은 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSteelSkirtSkimpy": {
+   "base": "RestraintSteelSkirt",
+   "ko": "철갑 치마"
+  },
+  "RestraintSteelSkirtSkimpyDesc": {
+   "base": "RestraintSteelSkirtDesc",
+   "ko": "빛나는 구속... 아니, 갑옷을 입은 기사입니다!"
+  },
+  "RestraintSteelSkirtSkimpyDesc2": {
+   "base": "RestraintSteelSkirtDesc2",
+   "ko": "방어력 +5와 높은 보호를 제공합니다. 은신이나 회피율에는 영향이 없습니다."
+  },
+  "RestraintSwimsuitMimic": {
+   "base": "RestraintSwimsuit",
+   "ko": "수영복"
+  },
+  "RestraintSwimsuitMimicDesc": {
+   "base": "RestraintSwimsuitDesc",
+   "ko": "최고의 제복입니다. 편의를 위해 뒤쪽에 (잠글 수 있는) 지퍼가 달려 있습니다!"
+  },
+  "RestraintSwimsuitMimicDesc2": {
+   "base": "RestraintSwimsuitDesc2",
+   "ko": "불필요한 옷을 제거하고 회피 +10을 추가합니다. 비누 및 접착 저항 +20, 흠뻑 젖음 상태가 더 빨리 마릅니다."
+  },
+  "RestraintSwimsuitMimicHoly": {
+   "base": "RestraintSwimsuit",
+   "ko": "수영복"
+  },
+  "RestraintSwimsuitMimicHolyDesc": {
+   "base": "RestraintSwimsuitDesc",
+   "ko": "최고의 제복입니다. 편의를 위해 뒤쪽에 (잠글 수 있는) 지퍼가 달려 있습니다!"
+  },
+  "RestraintSwimsuitMimicHolyDesc2": {
+   "base": "RestraintSwimsuitDesc2",
+   "ko": "불필요한 옷을 제거하고 회피 +10을 추가합니다. 비누 및 접착 저항 +20, 흠뻑 젖음 상태가 더 빨리 마릅니다."
+  }
+ }
+}
